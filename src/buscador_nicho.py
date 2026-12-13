@@ -112,9 +112,10 @@ def baixar_video_nicho(video: dict, cookies_file: str | None = None) -> str | No
         "format": "bv*+ba/b",
         "outtmpl": caminho_saida,
         "merge_output_format": "mp4",
+        "js_runtimes": {"node": {}},
         "extractor_args": {
             "youtube": {
-                "player_client": ["web", "tv_embedded"],
+                "player_client": ["tv", "web"],
             }
         },
     })
