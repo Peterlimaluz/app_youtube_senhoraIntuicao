@@ -114,7 +114,7 @@ def baixar_video_nicho(video: dict, cookies_file: str | None = None) -> str | No
         "merge_output_format": "mp4",
         "extractor_args": {
             "youtube": {
-                "player_client": ["android", "web"],
+                "player_client": ["web", "tv_embedded"],
             }
         },
     })
