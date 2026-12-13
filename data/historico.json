@@ -1,0 +1,36 @@
+{
+  "videos": {
+    "tiktok_7718870760600784129": {
+      "plataforma": "tiktok",
+      "video_id": "7718870760600784129",
+      "titulo": "Video 7718870760600784129",
+      "url": "https://www.tiktok.com/@senhoraintuicao/video/7718870760600784129",
+      "status": "baixado",
+      "atualizado_em": "2026-12-13T17:34:57.763621"
+    },
+    "tiktok_7718793664549457153": {
+      "plataforma": "tiktok",
+      "video_id": "7718793664549457153",
+      "titulo": "Video 7718793664549457153",
+      "url": "https://www.tiktok.com/@senhoraintuicao/video/7718793664549457153",
+      "status": "postado",
+      "atualizado_em": "2026-12-13T17:35:04.763760"
+    },
+    "tiktok_7718233730074152193": {
+      "plataforma": "tiktok",
+      "video_id": "7718233730074152193",
+      "titulo": "Video 7718233730074152193",
+      "url": "https://www.tiktok.com/@senhoraintuicao/video/7718233730074152193",
+      "status": "baixado",
+      "atualizado_em": "2026-12-13T17:35:05.991445"
+    },
+    "tiktok_7718187156228869382": {
+      "plataforma": "tiktok",
+      "video_id": "7718187156228869382",
+      "titulo": "que a vontade dele sempre prevaleça ",
+      "url": "https://www.tiktok.com/@senhoraintuicao/video/7718187156228869382",
+      "status": "postado",
+      "atualizado_em": "2026-12-13T17:35:13.269379"
+    }
+  }
+}
