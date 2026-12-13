@@ -2,6 +2,7 @@ import os
 import random
 import yt_dlp
 from src.database import ja_processado, registrar_video
+from typing import Any
 
 TEMP_DIR = "temp"
 PLATAFORMA_BUSCA = "nicho_yt"
@@ -23,8 +24,8 @@ def _obter_termos() -> list[str]:
     return TERMOS_PADRAO
 
 
-def _opcoes_base(cookies_file: str | None = None) -> dict:
-    opts = {
+def _opcoes_base(cookies_file: str | None = None) -> Any:
+    opts: dict[str, Any] = {
         "quiet": True,
         "no_warnings": True,
         "ignoreerrors": True,
@@ -108,9 +109,14 @@ def baixar_video_nicho(video: dict, cookies_file: str | None = None) -> str | No
 
     opts = _opcoes_base(cookies_file)
     opts.update({
-        "format": "bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best",
+        "format": "bv*+ba/b",
         "outtmpl": caminho_saida,
         "merge_output_format": "mp4",
+        "extractor_args": {
+            "youtube": {
+                "player_client": ["android", "web"],
+            }
+        },
     })
 
     with yt_dlp.YoutubeDL(opts) as ydl:
