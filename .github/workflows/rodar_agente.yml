@@ -20,7 +20,7 @@ jobs:
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       YT_PRIVACY_STATUS: "public"
-      NICHO_TERMOS: "frases motivacionais shorts,conselhos de relacionamento,disciplina e dedicação,superação e foco"
+      NICHO_TERMOS: "motivacao,frasesmotivacionais,relacionamento,disciplina,reflexao"
       MAX_UPLOADS_DIA: "5"
       MAX_UPLOADS_POR_EXECUCAO: "2"
 
