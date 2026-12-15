@@ -21,8 +21,8 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       YT_PRIVACY_STATUS: "public"
       NICHO_TERMOS: "@senhoraintuicao,@motivarmulher_,@ahesyra,@mulherdesucesso.2k,@mulheres_empoderadas78"
-      MAX_UPLOADS_DIA: "5"
-      MAX_UPLOADS_POR_EXECUCAO: "2"
+      MAX_UPLOADS_DIA: "3"
+      MAX_UPLOADS_POR_EXECUCAO: "1"
 
     steps:
       - name: Baixar repositório
