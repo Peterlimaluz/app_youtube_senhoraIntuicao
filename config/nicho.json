@@ -1,0 +1,94 @@
+{
+  "canal": {
+    "nome": "Senhora Intuição",
+    "nicho": "psicologia_feminina_intuicao_autoestima_amor_proprio_e_relacionamentos",
+    "categoria_youtube": "22",
+    "idioma": "pt-BR",
+    "privacidade_padrao": "public"
+  },
+  "limites": {
+    "max_longos_dia": 1,
+    "max_shorts_dia": 2,
+    "max_uploads_por_execucao": 1
+  },
+  "captura": {
+    "fontes": [
+      "pixabay"
+    ],
+    "queries_longo": [
+      "woman silhouette window night",
+      "candle light dark aesthetic",
+      "city lights rain night",
+      "woman coffee morning calm",
+      "red rose dark shadow",
+      "moonlight ocean night calm",
+      "woman walking city evening",
+      "luxury dark interior shadows"
+    ],
+    "queries_short": [
+      "woman silhouette dark",
+      "candle flame dark",
+      "rain window night",
+      "red rose dark",
+      "moonlight night clouds",
+      "coffee cup morning light",
+      "city night bokeh",
+      "woman sunset silhouette"
+    ],
+    "duracao_min_clipe_seg": 5,
+    "largura_min_px": 720
+  },
+  "edicao": {
+    "fps": 30,
+    "duracao_corte_longo_seg": 5.0,
+    "qtd_clipes_longo": 18,
+    "duracao_corte_short_seg": 4.0,
+    "qtd_clipes_short": 8,
+    "filtro_cor": "eq=contrast=1.14:brightness=-0.02:saturation=1.08",
+    "aplicar_vinheta": true,
+    "fator_velocidade": 1.02,
+    "marca_dagua": "assets/logo.png",
+    "pasta_musicas": "assets/musicas",
+    "volume_musica_com_voz": 0.14,
+    "volume_musica_sem_voz": 0.45
+  },
+  "narracao": {
+    "ativar_edge_tts": true,
+    "voz_edge_tts": "pt-BR-FranciscaNeural",
+    "pasta_roteiros": "content/roteiros"
+  },
+  "legendas": {
+    "ativar": true,
+    "fonte": "DejaVu Sans",
+    "tamanho_short": 62,
+    "tamanho_longo": 48,
+    "max_palavras_short": 4,
+    "max_palavras_longo": 6,
+    "caixa_alta_short": true,
+    "cor_primaria": "&H00FFFFFF",
+    "cor_contorno": "&H00000000",
+    "margem_inferior_short": 280,
+    "margem_inferior_longo": 70
+  },
+  "metadados": {
+    "titulo_padrao_longo": "Sinais Silenciosos Que a Sua Intuição Já Percebeu Antes de Você",
+    "titulo_padrao_short": "Nunca Ignore o Primeiro Sinal Que a Sua Intuição Mostra",
+    "descricao_rodape": "Inscreva-se no Senhora Intuição para reflexões diárias sobre intuição feminina, amor-próprio, relacionamentos saudáveis e inteligência emocional.",
+    "tags_base": [
+      "intuição feminina",
+      "amor próprio",
+      "relacionamentos",
+      "psicologia feminina",
+      "autoestima",
+      "inteligência emocional",
+      "reflexão",
+      "senhora intuição"
+    ],
+    "hashtags_shorts": [
+      "#Shorts",
+      "#intuicao",
+      "#amorproprio",
+      "#relacionamentos"
+    ]
+  }
+}

@@ -1,10 +1,23 @@
+import argparse
+import math
 import os
 import shutil
+from datetime import datetime
 from dotenv import load_dotenv
 
-from src.database import contar_uploads_hoje, registrar_video
-from src.monitor_perfis import listar_novos_videos, baixar_video
-from src.buscador_nicho import buscar_videos_nicho, baixar_video_nicho
+from src.config_loader import carregar_config
+from src.database import (
+    contar_uploads_hoje,
+    listar_titulos_recentes,
+    registrar_clipes_usados,
+    registrar_roteiro_usado,
+    registrar_upload,
+    roteiro_ja_usado,
+)
+from src.capturador_midia import capturar_clipes
+from src.gerador_roteiro import gerar_roteiro_automatico
+from src.legendador import _obter_duracao_audio, gerar_narracao_e_legenda
+from src.transformador_video import montar_video_unico
 from src.analisador_video import analisar_video
 from src.youtube_uploader import fazer_upload_youtube
 
@@ -14,7 +27,6 @@ TEMP_DIR = "temp"
 
 
 def limpar_pasta_temp():
-    """Remove qualquer arquivo residual da pasta temp/."""
     if not os.path.exists(TEMP_DIR):
         return
     for nome in os.listdir(TEMP_DIR):
@@ -28,125 +40,178 @@ def limpar_pasta_temp():
             print(f"[AVISO] Não foi possível remover {caminho}: {e}")
 
 
-def processar_e_publicar(video: dict, caminho_arquivo: str) -> bool:
-    """
-    Analisa o vídeo com ffprobe, faz o upload no YouTube, atualiza o histórico
-    e apaga o arquivo temporário.
-    """
-    try:
-        info_video = analisar_video(caminho_arquivo)
-        eh_short = info_video["eh_short"]
-        print(
-            f" -> Analisado: {info_video['duracao']}s "
-            f"({info_video['largura']}x{info_video['altura']}) | "
-            f"Formato: {info_video['formato'].upper()}"
-        )
+def _selecionar_roteiro_local(cfg: dict, formato: str) -> tuple[str | None, str | None, str | None]:
+    """Procura um roteiro .txt ainda não usado em content/roteiros/."""
+    pasta = cfg.get("narracao", {}).get("pasta_roteiros", "")
+    if not pasta or not os.path.isdir(pasta):
+        return None, None, None
 
-        tags = ["motivacao", "relacionamento", "dedicacao", "reflexao"]
-        if video.get("termo"):
-            tags.append(video["termo"])
+    prefixo = "short" if formato == "shorts" else "longo"
+    arquivos = sorted(f for f in os.listdir(pasta) if f.lower().endswith(".txt"))
 
-        descricao = (
-            f"{video['titulo']}\n\n"
-            "Inscreva-se no canal para mais reflexões diárias sobre relacionamento, "
-            "disciplina e motivação."
-        )
+    candidatos = [f for f in arquivos if prefixo in f.lower()] or arquivos
+    for nome in candidatos:
+        if roteiro_ja_usado(nome):
+            continue
+        caminho = os.path.join(pasta, nome)
+        with open(caminho, "r", encoding="utf-8") as f:
+            linhas = [l.strip() for l in f.readlines() if l.strip()]
+        if len(linhas) >= 2:
+            return nome, linhas[0], " ".join(linhas[1:])
 
-        yt_id = fazer_upload_youtube(
-            caminho_arquivo=caminho_arquivo,
-            titulo=video["titulo"],
-            descricao=descricao,
-            tags=tags,
-            eh_short=eh_short,
-        )
-
-        if yt_id:
-            registrar_video(
-                plataforma=video["plataforma"],
-                video_id=video["id"],
-                titulo=video["titulo"],
-                url=video["url"],
-                status="postado",
-            )
-            return True
-
-        registrar_video(
-            plataforma=video["plataforma"],
-            video_id=video["id"],
-            titulo=video["titulo"],
-            url=video["url"],
-            status="erro_upload",
-        )
-        return False
-
-    except Exception as e:
-        print(f"    [ERRO] Falha ao processar {video['id']}: {e}")
-        return False
-
-    finally:
-        if caminho_arquivo and os.path.exists(caminho_arquivo):
-            os.remove(caminho_arquivo)
+    return None, None, None
 
 
-def executar_agente():
-    max_dia = int(os.getenv("MAX_UPLOADS_DIA", "5"))
-    max_execucao = int(os.getenv("MAX_UPLOADS_POR_EXECUCAO", "2"))
-    limite_checagem = int(os.getenv("MAX_VIDEOS_POR_CHECAGEM", "5"))
-    cookies = os.getenv("COOKIES_FILE")
+def _decidir_proximo_formato(cfg: dict, modo: str) -> str | None:
+    limites = cfg["limites"]
+    longos_hoje = contar_uploads_hoje(formato="longo")
+    shorts_hoje = contar_uploads_hoje(formato="shorts")
 
-    uploads_hoje = contar_uploads_hoje()
-    vagas_dia = max_dia - uploads_hoje
+    max_longos = int(limites.get("max_longos_dia", 1))
+    max_shorts = int(limites.get("max_shorts_dia", 2))
 
-    if vagas_dia <= 0:
-        print(f"[LIMITE] Cota diária atingida ({uploads_hoje}/{max_dia} uploads hoje). Encerrando.")
+    print(f"[COTA HOJE] Longos: {longos_hoje}/{max_longos} | Shorts: {shorts_hoje}/{max_shorts}")
+
+    if modo == "longo":
+        return "longo" if longos_hoje < max_longos else None
+    if modo == "short":
+        return "shorts" if shorts_hoje < max_shorts else None
+
+    if longos_hoje < max_longos:
+        return "longo"
+    if shorts_hoje < max_shorts:
+        return "shorts"
+    return None
+
+
+def executar_agente(modo: str = "auto", dry_run: bool = False):
+    cfg = carregar_config()
+    canal_nome = cfg["canal"]["nome"]
+    print(f"[INÍCIO] Canal: {canal_nome} | Nicho: {cfg['canal']['nicho']} | Modo: {modo}")
+
+    formato = _decidir_proximo_formato(cfg, modo)
+    if not formato:
+        print("[LIMITE] Meta diária já atingida para o formato solicitado. Encerrando.")
         return
 
-    vagas_agora = min(vagas_dia, max_execucao)
-    enviados_agora = 0
-    print(f"[INÍCIO] Uploads hoje: {uploads_hoje}/{max_dia} | Vagas nesta execução: {vagas_agora}")
-
     try:
-        # 1. PRIORIDADE 1: Seus perfis (TikTok e Instagram)
-        perfis = [
-            ("tiktok", os.getenv("TIKTOK_PROFILE_URL", "")),
-            ("instagram", os.getenv("INSTAGRAM_PROFILE_URL", "")),
-        ]
+        descricao_unica = None
+        nome_roteiro, titulo, texto_narracao = _selecionar_roteiro_local(cfg, formato)
+        if not texto_narracao:
+            print(" -> Sem roteiro .txt pendente; gerando título, descrição e roteiro únicos via Gemini API...")
+            titulos_recentes = listar_titulos_recentes(limite=25)
+            titulo, texto_narracao, descricao_unica = gerar_roteiro_automatico(
+                cfg, formato=formato, titulos_ja_usados=titulos_recentes
+            )
 
-        for plataforma, url in perfis:
-            if enviados_agora >= vagas_agora or not url:
-                continue
+        if not texto_narracao or not titulo:
+            print(
+                "[BLOQUEADO] Nenhum roteiro disponível (nem .txt novo em content/roteiros/ "
+                "nem GEMINI_API_KEY configurada). Upload cancelado para evitar vídeo mudo/repetido."
+            )
+            return
 
-            print(f"\n[{plataforma.upper()}] Verificando novos vídeos...")
-            novos = listar_novos_videos(plataforma, url, limite=limite_checagem, cookies_file=cookies)
-            print(f"[{plataforma.upper()}] Encontrados {len(novos)} vídeo(s) novo(s).")
+        print(f" -> Título definido: {titulo}")
 
-            for video in novos:
-                if enviados_agora >= vagas_agora:
-                    break
-                print(f" -> Baixando {video['id']}...")
-                caminho = baixar_video(video, cookies_file=cookies)
-                if caminho and processar_e_publicar(video, caminho):
-                    enviados_agora += 1
+        os.makedirs(TEMP_DIR, exist_ok=True)
+        audio_tmp = os.path.join(TEMP_DIR, "narracao.mp3")
+        ass_tmp = os.path.join(TEMP_DIR, "legenda.ass")
+        voz = cfg.get("narracao", {}).get("voz_edge_tts", "pt-BR-FranciscaNeural")
+        print(f" -> Gerando narração ({voz}) e legenda sincronizada...")
+        caminho_narracao, caminho_legenda = gerar_narracao_e_legenda(
+            texto=texto_narracao,
+            caminho_audio=audio_tmp,
+            caminho_ass=ass_tmp,
+            cfg=cfg,
+            formato=formato,
+        )
+        if not caminho_narracao:
+            print("[ERRO] Falha ao gerar áudio da narração. Upload cancelado.")
+            return
 
-        # 2. PRIORIDADE 2: Busca automática por nicho (se ainda houver vaga)
-        restantes = vagas_agora - enviados_agora
-        if restantes > 0:
-            print(f"\n[NICHO] Buscando até {restantes} vídeo(s) de relacionamento/motivação...")
-            videos_nicho = buscar_videos_nicho(max_videos=restantes, cookies_file=cookies)
+        duracao_audio = _obter_duracao_audio(caminho_narracao)
+        edicao = cfg["edicao"]
+        duracao_corte = float(
+            edicao["duracao_corte_short_seg"]
+            if formato == "shorts"
+            else edicao["duracao_corte_longo_seg"]
+        )
+        qtd_clipes_necessarios = max(4, math.ceil(duracao_audio / duracao_corte) + 1)
+        print(f" -> Duração da narração: {duracao_audio:.1f}s | Clipes necessários: {qtd_clipes_necessarios}")
 
-            for video in videos_nicho:
-                if enviados_agora >= vagas_agora:
-                    break
-                print(f" -> Baixando {video['id']} ({video['termo']})...")
-                caminho = baixar_video_nicho(video, cookies_file=cookies)
-                if caminho and processar_e_publicar(video, caminho):
-                    enviados_agora += 1
+        clipes = capturar_clipes(cfg, formato=formato, qtd_desejada=qtd_clipes_necessarios)
+        if not clipes:
+            print("[ERRO] Nenhum clipe encontrado. Verifique PIXABAY_API_KEY / PEXELS_API_KEY.")
+            return
 
-        print(f"\n[FIM] Execução concluída. Novos uploads realizados: {enviados_agora}")
+        producao_id = f"{formato}_{datetime.now().strftime('%Y%m%d_%H%M%S')}"
+        saida_final = os.path.join(TEMP_DIR, f"{producao_id}.mp4")
+        print(f" -> Montando vídeo único ({formato.upper()}) com {len(clipes)} clipes...")
+        montar_video_unico(
+            clipes=clipes,
+            caminho_final=saida_final,
+            cfg=cfg,
+            formato=formato,
+            caminho_narracao=caminho_narracao,
+            caminho_legenda=caminho_legenda,
+        )
+
+        info_video = analisar_video(saida_final)
+        print(
+            f" -> Vídeo pronto: {info_video['duracao']}s "
+            f"({info_video['largura']}x{info_video['altura']}) | "
+            f"Formato detectado: {info_video['formato'].upper()}"
+        )
+
+        meta_cfg = cfg["metadados"]
+        corpo_desc = descricao_unica if descricao_unica else titulo
+        rodape = meta_cfg.get("descricao_rodape", "").strip()
+        descricao = f"{corpo_desc}\n\n{rodape}".strip()
+        tags = list(meta_cfg.get("tags_base", []))
+
+        if dry_run:
+            print(f"[DRY-RUN] Vídeo gerado em {saida_final}. Upload no YouTube ignorado.")
+            return
+
+        yt_id = fazer_upload_youtube(
+            caminho_arquivo=saida_final,
+            titulo=titulo,
+            descricao=descricao,
+            tags=tags,
+            eh_short=info_video["eh_short"],
+            cfg=cfg,
+        )
+
+        clipes_ids = [f"{c['fonte']}_{c['id']}" for c in clipes]
+        if yt_id:
+            registrar_clipes_usados(clipes)
+            if nome_roteiro:
+                registrar_roteiro_usado(nome_roteiro)
+            registrar_upload(
+                producao_id=producao_id,
+                formato=formato,
+                titulo=titulo,
+                status="postado",
+                youtube_id=yt_id,
+                clipes_ids=clipes_ids,
+            )
+        else:
+            registrar_upload(
+                producao_id=producao_id,
+                formato=formato,
+                titulo=titulo,
+                status="erro_upload",
+                clipes_ids=clipes_ids,
+            )
 
     finally:
-        limpar_pasta_temp()
+        if not dry_run:
+            limpar_pasta_temp()
 
 
 if __name__ == "__main__":
-    executar_agente()
+    parser = argparse.ArgumentParser(description="Agente autônomo de canal dark para YouTube")
+    parser.add_argument("--modo", choices=["auto", "longo", "short"], default="auto")
+    parser.add_argument("--dry-run", action="store_true", help="Gera o vídeo local sem subir ao YouTube")
+    args = parser.parse_args()
+    executar_agente(modo=args.modo, dry_run=args.dry_run)

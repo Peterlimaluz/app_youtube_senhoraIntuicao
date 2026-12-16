@@ -1,7 +1,12 @@
-name: Agente YouTube Autônomo
+name: Agente Canal Dark YouTube
 
 on:
   workflow_dispatch:
+    inputs:
+      modo:
+        description: "Tipo de vídeo para gerar agora (auto, longo, short)"
+        required: false
+        default: "auto"
 
 permissions:
   contents: write
@@ -12,17 +17,13 @@ jobs:
 
     env:
       TZ: America/Sao_Paulo
-      TIKTOK_PROFILE_URL: ${{ secrets.TIKTOK_PROFILE_URL }}
-      INSTAGRAM_PROFILE_URL: ${{ secrets.INSTAGRAM_PROFILE_URL }}
-      MAX_VIDEOS_POR_CHECAGEM: "5"
-      COOKIES_FILE: "cookies.txt"
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       YT_PRIVACY_STATUS: "public"
-      NICHO_TERMOS: "@senhoraintuicao,@motivarmulher_,@ahesyra,@mulherdesucesso.2k,@mulheres_empoderadas78"
-      MAX_UPLOADS_DIA: "3"
-      MAX_UPLOADS_POR_EXECUCAO: "1"
 
     steps:
       - name: Baixar repositório
@@ -36,21 +37,14 @@ jobs:
       - name: Instalar dependências
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-          pip install --upgrade "yt-dlp[default]"
-
-      - name: Criar cookies.txt (se configurado nos Secrets)
-        env:
-          COOKIES_TXT: ${{ secrets.COOKIES_TXT }}
-        run: |
-          if [ -n "$COOKIES_TXT" ]; then
-            printf "%s" "$COOKIES_TXT" > cookies.txt
-          fi
 
       - name: Executar agente
-        run: python main.py
+        run: |
+          MODO="${{ github.event.inputs.modo || 'auto' }}"
+          python main.py --modo "$MODO"
 
       - name: Salvar historico.json atualizado
         run: |

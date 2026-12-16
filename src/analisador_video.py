@@ -31,7 +31,6 @@ def analisar_video(caminho_arquivo: str) -> dict:
     largura = int(stream_video.get("width", 0))
     altura = int(stream_video.get("height", 0))
 
-    # Corrige dimensões caso o vídeo tenha metadado de rotação (90 ou 270 graus)
     rotacao = int(stream_video.get("tags", {}).get("rotate", 0))
     if not rotacao:
         for side_data in stream_video.get("side_data_list", []):
