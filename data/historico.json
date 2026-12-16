@@ -159,6 +159,22 @@
       "url": "https://www.tiktok.com/@ahesyra/video/7712857233662414086",
       "status": "postado",
       "atualizado_em": "2026-12-16T10:05:51.338757"
+    },
+    "tiktok_7719961689004838196": {
+      "plataforma": "tiktok",
+      "video_id": "7719961689004838196",
+      "titulo": "Video 7719961689004838196",
+      "url": "https://www.tiktok.com/@senhoraintuicao/video/7719961689004838196",
+      "status": "ignorado_sem_video",
+      "atualizado_em": "2026-12-16T15:05:48.526560"
+    },
+    "nicho_tt_7710236150887124244": {
+      "plataforma": "nicho_tt",
+      "video_id": "7710236150887124244",
+      "titulo": "NEM SEMPRE VOCÊ RECEBERÁ O MESMO QUE ESTÁ DISPOSTA A OFERECER. E tudo...",
+      "url": "https://www.tiktok.com/@mulherdesucesso.2k/video/7710236150887124244",
+      "status": "ignorado_carrossel",
+      "atualizado_em": "2026-12-16T15:05:55.497723"
     }
   }
 }
