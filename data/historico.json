@@ -422,6 +422,37 @@
         "pixabay_154085"
       ],
       "atualizado_em": "2026-12-16T22:06:58.227807"
+    },
+    "longo_20261217_100607": {
+      "formato": "longo",
+      "titulo": "O Custo Oculto de Explicar Seus Sentimentos a Quem Decide Não Entender",
+      "status": "postado",
+      "youtube_id": "twda90J-qww",
+      "url_youtube": "https://youtu.be/twda90J-qww",
+      "clipes_ids": [
+        "pixabay_7093",
+        "pixabay_11721",
+        "pixabay_329556",
+        "pixabay_249590",
+        "pixabay_77333",
+        "pixabay_217850",
+        "pixabay_12127",
+        "pixabay_216651",
+        "pixabay_75968",
+        "pixabay_37363",
+        "pixabay_230248",
+        "pixabay_18386",
+        "pixabay_7260",
+        "pixabay_127690",
+        "pixabay_202368",
+        "pixabay_427",
+        "pixabay_425",
+        "pixabay_6403",
+        "pixabay_23544",
+        "pixabay_24745",
+        "pixabay_6387"
+      ],
+      "atualizado_em": "2026-12-17T10:08:32.465109"
     }
   },
   "clipes_usados": {
@@ -655,6 +686,153 @@
       "query": "moonlight night clouds",
       "pagina_origem": "https://pixabay.com/videos/id-154085/",
       "usado_em": "2026-12-16T22:06:58.225821"
+    },
+    "pixabay_7093": {
+      "fonte": "pixabay",
+      "id": "7093",
+      "query": "moonlight ocean night calm",
+      "pagina_origem": "https://pixabay.com/videos/id-7093/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_11721": {
+      "fonte": "pixabay",
+      "id": "11721",
+      "query": "moonlight ocean night calm",
+      "pagina_origem": "https://pixabay.com/videos/id-11721/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_329556": {
+      "fonte": "pixabay",
+      "id": "329556",
+      "query": "moonlight ocean night calm",
+      "pagina_origem": "https://pixabay.com/videos/id-329556/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_249590": {
+      "fonte": "pixabay",
+      "id": "249590",
+      "query": "moonlight ocean night calm",
+      "pagina_origem": "https://pixabay.com/videos/id-249590/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_77333": {
+      "fonte": "pixabay",
+      "id": "77333",
+      "query": "moonlight ocean night calm",
+      "pagina_origem": "https://pixabay.com/videos/id-77333/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_217850": {
+      "fonte": "pixabay",
+      "id": "217850",
+      "query": "moonlight ocean night calm",
+      "pagina_origem": "https://pixabay.com/videos/id-217850/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_12127": {
+      "fonte": "pixabay",
+      "id": "12127",
+      "query": "moonlight ocean night calm",
+      "pagina_origem": "https://pixabay.com/videos/id-12127/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_216651": {
+      "fonte": "pixabay",
+      "id": "216651",
+      "query": "moonlight ocean night calm",
+      "pagina_origem": "https://pixabay.com/videos/id-216651/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_75968": {
+      "fonte": "pixabay",
+      "id": "75968",
+      "query": "moonlight ocean night calm",
+      "pagina_origem": "https://pixabay.com/videos/id-75968/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_37363": {
+      "fonte": "pixabay",
+      "id": "37363",
+      "query": "moonlight ocean night calm",
+      "pagina_origem": "https://pixabay.com/videos/id-37363/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_230248": {
+      "fonte": "pixabay",
+      "id": "230248",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-230248/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_18386": {
+      "fonte": "pixabay",
+      "id": "18386",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-18386/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_7260": {
+      "fonte": "pixabay",
+      "id": "7260",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-7260/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_127690": {
+      "fonte": "pixabay",
+      "id": "127690",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-127690/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_202368": {
+      "fonte": "pixabay",
+      "id": "202368",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-202368/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_427": {
+      "fonte": "pixabay",
+      "id": "427",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-427/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_425": {
+      "fonte": "pixabay",
+      "id": "425",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-425/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_6403": {
+      "fonte": "pixabay",
+      "id": "6403",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-6403/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_23544": {
+      "fonte": "pixabay",
+      "id": "23544",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-23544/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_24745": {
+      "fonte": "pixabay",
+      "id": "24745",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-24745/",
+      "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_6387": {
+      "fonte": "pixabay",
+      "id": "6387",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-6387/",
+      "usado_em": "2026-12-17T10:08:32.463952"
     }
   },
   "roteiros_usados": []
