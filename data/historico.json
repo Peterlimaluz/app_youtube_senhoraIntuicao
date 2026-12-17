@@ -453,6 +453,26 @@
         "pixabay_6387"
       ],
       "atualizado_em": "2026-12-17T10:08:32.465109"
+    },
+    "shorts_20261217_150613": {
+      "formato": "shorts",
+      "titulo": "O silêncio que faz qualquer homem repensar o valor de te perder",
+      "status": "postado",
+      "youtube_id": "p0njb7-ZkOU",
+      "url_youtube": "https://youtu.be/p0njb7-ZkOU",
+      "clipes_ids": [
+        "pixabay_374943",
+        "pixabay_298967",
+        "pixabay_258435",
+        "pixabay_375113",
+        "pixabay_227567",
+        "pixabay_86867",
+        "pixabay_316767",
+        "pixabay_140068",
+        "pixabay_307864",
+        "pixabay_216199"
+      ],
+      "atualizado_em": "2026-12-17T15:07:53.249783"
     }
   },
   "clipes_usados": {
@@ -833,6 +853,76 @@
       "query": "woman walking city evening",
       "pagina_origem": "https://pixabay.com/videos/id-6387/",
       "usado_em": "2026-12-17T10:08:32.463952"
+    },
+    "pixabay_374943": {
+      "fonte": "pixabay",
+      "id": "374943",
+      "query": "moonlight night clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-374943/",
+      "usado_em": "2026-12-17T15:07:53.247134"
+    },
+    "pixabay_298967": {
+      "fonte": "pixabay",
+      "id": "298967",
+      "query": "moonlight night clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-298967/",
+      "usado_em": "2026-12-17T15:07:53.247134"
+    },
+    "pixabay_258435": {
+      "fonte": "pixabay",
+      "id": "258435",
+      "query": "moonlight night clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-258435/",
+      "usado_em": "2026-12-17T15:07:53.247134"
+    },
+    "pixabay_375113": {
+      "fonte": "pixabay",
+      "id": "375113",
+      "query": "rain window night",
+      "pagina_origem": "https://pixabay.com/videos/id-375113/",
+      "usado_em": "2026-12-17T15:07:53.247134"
+    },
+    "pixabay_227567": {
+      "fonte": "pixabay",
+      "id": "227567",
+      "query": "coffee cup morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-227567/",
+      "usado_em": "2026-12-17T15:07:53.247134"
+    },
+    "pixabay_86867": {
+      "fonte": "pixabay",
+      "id": "86867",
+      "query": "coffee cup morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-86867/",
+      "usado_em": "2026-12-17T15:07:53.247134"
+    },
+    "pixabay_316767": {
+      "fonte": "pixabay",
+      "id": "316767",
+      "query": "woman silhouette dark",
+      "pagina_origem": "https://pixabay.com/videos/id-316767/",
+      "usado_em": "2026-12-17T15:07:53.247134"
+    },
+    "pixabay_140068": {
+      "fonte": "pixabay",
+      "id": "140068",
+      "query": "city night bokeh",
+      "pagina_origem": "https://pixabay.com/videos/id-140068/",
+      "usado_em": "2026-12-17T15:07:53.247134"
+    },
+    "pixabay_307864": {
+      "fonte": "pixabay",
+      "id": "307864",
+      "query": "woman sunset silhouette",
+      "pagina_origem": "https://pixabay.com/videos/id-307864/",
+      "usado_em": "2026-12-17T15:07:53.247134"
+    },
+    "pixabay_216199": {
+      "fonte": "pixabay",
+      "id": "216199",
+      "query": "woman sunset silhouette",
+      "pagina_origem": "https://pixabay.com/videos/id-216199/",
+      "usado_em": "2026-12-17T15:07:53.247134"
     }
   },
   "roteiros_usados": []
