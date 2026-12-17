@@ -403,6 +403,25 @@
         "pixabay_3595"
       ],
       "atualizado_em": "2026-12-16T17:19:59.304093"
+    },
+    "shorts_20261216_220604": {
+      "formato": "shorts",
+      "titulo": "O perigo invisível de se adaptar demais para agradar alguém",
+      "status": "postado",
+      "youtube_id": "WlW4IFD7HHU",
+      "url_youtube": "https://youtu.be/WlW4IFD7HHU",
+      "clipes_ids": [
+        "pixabay_238823",
+        "pixabay_301636",
+        "pixabay_209633",
+        "pixabay_217611",
+        "pixabay_301631",
+        "pixabay_188104",
+        "pixabay_161425",
+        "pixabay_178193",
+        "pixabay_154085"
+      ],
+      "atualizado_em": "2026-12-16T22:06:58.227807"
     }
   },
   "clipes_usados": {
@@ -573,6 +592,69 @@
       "query": "woman coffee morning calm",
       "pagina_origem": "https://pixabay.com/videos/id-3595/",
       "usado_em": "2026-12-16T17:19:59.303363"
+    },
+    "pixabay_238823": {
+      "fonte": "pixabay",
+      "id": "238823",
+      "query": "coffee cup morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-238823/",
+      "usado_em": "2026-12-16T22:06:58.225821"
+    },
+    "pixabay_301636": {
+      "fonte": "pixabay",
+      "id": "301636",
+      "query": "woman sunset silhouette",
+      "pagina_origem": "https://pixabay.com/videos/id-301636/",
+      "usado_em": "2026-12-16T22:06:58.225821"
+    },
+    "pixabay_209633": {
+      "fonte": "pixabay",
+      "id": "209633",
+      "query": "woman sunset silhouette",
+      "pagina_origem": "https://pixabay.com/videos/id-209633/",
+      "usado_em": "2026-12-16T22:06:58.225821"
+    },
+    "pixabay_217611": {
+      "fonte": "pixabay",
+      "id": "217611",
+      "query": "woman sunset silhouette",
+      "pagina_origem": "https://pixabay.com/videos/id-217611/",
+      "usado_em": "2026-12-16T22:06:58.225821"
+    },
+    "pixabay_301631": {
+      "fonte": "pixabay",
+      "id": "301631",
+      "query": "woman sunset silhouette",
+      "pagina_origem": "https://pixabay.com/videos/id-301631/",
+      "usado_em": "2026-12-16T22:06:58.225821"
+    },
+    "pixabay_188104": {
+      "fonte": "pixabay",
+      "id": "188104",
+      "query": "moonlight night clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-188104/",
+      "usado_em": "2026-12-16T22:06:58.225821"
+    },
+    "pixabay_161425": {
+      "fonte": "pixabay",
+      "id": "161425",
+      "query": "moonlight night clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-161425/",
+      "usado_em": "2026-12-16T22:06:58.225821"
+    },
+    "pixabay_178193": {
+      "fonte": "pixabay",
+      "id": "178193",
+      "query": "moonlight night clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-178193/",
+      "usado_em": "2026-12-16T22:06:58.225821"
+    },
+    "pixabay_154085": {
+      "fonte": "pixabay",
+      "id": "154085",
+      "query": "moonlight night clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-154085/",
+      "usado_em": "2026-12-16T22:06:58.225821"
     }
   },
   "roteiros_usados": []
