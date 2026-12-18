@@ -537,6 +537,26 @@
         "pixabay_74888"
       ],
       "atualizado_em": "2026-12-18T10:12:15.185946"
+    },
+    "shorts_20261218_150613": {
+      "formato": "shorts",
+      "titulo": "Quando a Mensagem Demora Horas e Você Decide Não Cobrar Nada",
+      "status": "postado",
+      "youtube_id": "6DTQRHZVMMM",
+      "url_youtube": "https://youtu.be/6DTQRHZVMMM",
+      "clipes_ids": [
+        "pixabay_206272",
+        "pixabay_10737",
+        "pixabay_24603",
+        "pixabay_342503",
+        "pixabay_6376",
+        "pixabay_212414",
+        "pixabay_426",
+        "pixabay_132932",
+        "pixabay_384849",
+        "pixabay_189214"
+      ],
+      "atualizado_em": "2026-12-18T15:07:15.443415"
     }
   },
   "clipes_usados": {
@@ -1295,6 +1315,76 @@
       "query": "sunset ocean silhouette woman",
       "pagina_origem": "https://pixabay.com/videos/id-74888/",
       "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_206272": {
+      "fonte": "pixabay",
+      "id": "206272",
+      "query": "woman silhouette sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-206272/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_10737": {
+      "fonte": "pixabay",
+      "id": "10737",
+      "query": "woman silhouette sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-10737/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_24603": {
+      "fonte": "pixabay",
+      "id": "24603",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-24603/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_342503": {
+      "fonte": "pixabay",
+      "id": "342503",
+      "query": "woman silhouette sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-342503/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_6376": {
+      "fonte": "pixabay",
+      "id": "6376",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-6376/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_212414": {
+      "fonte": "pixabay",
+      "id": "212414",
+      "query": "woman silhouette sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-212414/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_426": {
+      "fonte": "pixabay",
+      "id": "426",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-426/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_132932": {
+      "fonte": "pixabay",
+      "id": "132932",
+      "query": "woman silhouette sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-132932/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_384849": {
+      "fonte": "pixabay",
+      "id": "384849",
+      "query": "woman silhouette sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-384849/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_189214": {
+      "fonte": "pixabay",
+      "id": "189214",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-189214/",
+      "usado_em": "2026-12-18T15:07:15.441802"
     }
   },
   "roteiros_usados": []
