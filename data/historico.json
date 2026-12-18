@@ -473,6 +473,25 @@
         "pixabay_216199"
       ],
       "atualizado_em": "2026-12-17T15:07:53.249783"
+    },
+    "shorts_20261217_220636": {
+      "formato": "shorts",
+      "titulo": "O Poder de Desaparecer Quando Ele Deixa de Te Notar",
+      "status": "postado",
+      "youtube_id": "DZ4om-bpcbs",
+      "url_youtube": "https://youtu.be/DZ4om-bpcbs",
+      "clipes_ids": [
+        "pixabay_153559",
+        "pixabay_154223",
+        "pixabay_209264",
+        "pixabay_136322",
+        "pixabay_149793",
+        "pixabay_188535",
+        "pixabay_160632",
+        "pixabay_192196",
+        "pixabay_175765"
+      ],
+      "atualizado_em": "2026-12-17T22:07:21.326634"
     }
   },
   "clipes_usados": {
@@ -923,6 +942,69 @@
       "query": "woman sunset silhouette",
       "pagina_origem": "https://pixabay.com/videos/id-216199/",
       "usado_em": "2026-12-17T15:07:53.247134"
+    },
+    "pixabay_153559": {
+      "fonte": "pixabay",
+      "id": "153559",
+      "query": "moonlight night clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-153559/",
+      "usado_em": "2026-12-17T22:07:21.324081"
+    },
+    "pixabay_154223": {
+      "fonte": "pixabay",
+      "id": "154223",
+      "query": "moonlight night clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-154223/",
+      "usado_em": "2026-12-17T22:07:21.324081"
+    },
+    "pixabay_209264": {
+      "fonte": "pixabay",
+      "id": "209264",
+      "query": "moonlight night clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-209264/",
+      "usado_em": "2026-12-17T22:07:21.324081"
+    },
+    "pixabay_136322": {
+      "fonte": "pixabay",
+      "id": "136322",
+      "query": "moonlight night clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-136322/",
+      "usado_em": "2026-12-17T22:07:21.324081"
+    },
+    "pixabay_149793": {
+      "fonte": "pixabay",
+      "id": "149793",
+      "query": "city night bokeh",
+      "pagina_origem": "https://pixabay.com/videos/id-149793/",
+      "usado_em": "2026-12-17T22:07:21.324081"
+    },
+    "pixabay_188535": {
+      "fonte": "pixabay",
+      "id": "188535",
+      "query": "city night bokeh",
+      "pagina_origem": "https://pixabay.com/videos/id-188535/",
+      "usado_em": "2026-12-17T22:07:21.324081"
+    },
+    "pixabay_160632": {
+      "fonte": "pixabay",
+      "id": "160632",
+      "query": "moonlight night clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-160632/",
+      "usado_em": "2026-12-17T22:07:21.324081"
+    },
+    "pixabay_192196": {
+      "fonte": "pixabay",
+      "id": "192196",
+      "query": "moonlight night clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-192196/",
+      "usado_em": "2026-12-17T22:07:21.324081"
+    },
+    "pixabay_175765": {
+      "fonte": "pixabay",
+      "id": "175765",
+      "query": "moonlight night clouds",
+      "pagina_origem": "https://pixabay.com/videos/id-175765/",
+      "usado_em": "2026-12-17T22:07:21.324081"
     }
   },
   "roteiros_usados": []
