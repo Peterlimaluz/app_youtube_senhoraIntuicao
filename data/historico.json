@@ -492,6 +492,128 @@
         "pixabay_175765"
       ],
       "atualizado_em": "2026-12-17T22:07:21.326634"
+    },
+    "longo_20261218_100857": {
+      "formato": "longo",
+      "titulo": "Quando a Sua Paciência Vira Falta de Respeito Próprio",
+      "status": "postado",
+      "youtube_id": "hb2h0DYLyik",
+      "url_youtube": "https://youtu.be/hb2h0DYLyik",
+      "clipes_ids": [
+        "pixabay_99388",
+        "pixabay_3630",
+        "pixabay_999",
+        "pixabay_22183",
+        "pixabay_158104",
+        "pixabay_173330",
+        "pixabay_21175",
+        "pixabay_31654",
+        "pixabay_11722",
+        "pixabay_133988",
+        "pixabay_201308",
+        "pixabay_383541",
+        "pixabay_3158",
+        "pixabay_12380",
+        "pixabay_39836",
+        "pixabay_8756",
+        "pixabay_24882",
+        "pixabay_21782",
+        "pixabay_197530",
+        "pixabay_388514",
+        "pixabay_210786",
+        "pixabay_136256",
+        "pixabay_138588",
+        "pixabay_84970",
+        "pixabay_220828",
+        "pixabay_139365",
+        "pixabay_5278",
+        "pixabay_62249",
+        "pixabay_1694",
+        "pixabay_61893",
+        "pixabay_322480",
+        "pixabay_93269",
+        "pixabay_38057",
+        "pixabay_183960",
+        "pixabay_74888"
+      ],
+      "atualizado_em": "2026-12-18T10:12:15.185946"
+    },
+    "shorts_20261218_150613": {
+      "formato": "shorts",
+      "titulo": "Quando a Mensagem Demora Horas e Você Decide Não Cobrar Nada",
+      "status": "postado",
+      "youtube_id": "6DTQRHZVMMM",
+      "url_youtube": "https://youtu.be/6DTQRHZVMMM",
+      "clipes_ids": [
+        "pixabay_206272",
+        "pixabay_10737",
+        "pixabay_24603",
+        "pixabay_342503",
+        "pixabay_6376",
+        "pixabay_212414",
+        "pixabay_426",
+        "pixabay_132932",
+        "pixabay_384849",
+        "pixabay_189214"
+      ],
+      "atualizado_em": "2026-12-18T15:07:15.443415"
+    },
+    "shorts_20261218_221059": {
+      "formato": "shorts",
+      "titulo": "Quando o Cansaço Emocional Vence a Vontade de Justificar",
+      "status": "postado",
+      "youtube_id": "cR9y_zrOLjY",
+      "url_youtube": "https://youtu.be/cR9y_zrOLjY",
+      "clipes_ids": [
+        "pixabay_93273",
+        "pixabay_216598",
+        "pixabay_216833",
+        "pixabay_216597",
+        "pixabay_199001",
+        "pixabay_4101",
+        "pixabay_123824",
+        "pixabay_189813",
+        "pixabay_331030"
+      ],
+      "atualizado_em": "2026-12-18T22:11:43.851251"
+    },
+    "longo_20261219_100635": {
+      "formato": "longo",
+      "titulo": "Quando a Presença Deixa de Ser Valorizada na Relação",
+      "status": "postado",
+      "youtube_id": "yeIJvJNjyIA",
+      "url_youtube": "https://youtu.be/yeIJvJNjyIA",
+      "clipes_ids": [
+        "pixabay_32641",
+        "pixabay_6400",
+        "pixabay_6962",
+        "pixabay_186070",
+        "pixabay_140111",
+        "pixabay_15810",
+        "pixabay_31956",
+        "pixabay_43633",
+        "pixabay_2350",
+        "pixabay_22592",
+        "pixabay_2213",
+        "pixabay_181916",
+        "pixabay_139158",
+        "pixabay_122229",
+        "pixabay_84973",
+        "pixabay_6847",
+        "pixabay_275498",
+        "pixabay_275633",
+        "pixabay_221151",
+        "pixabay_42420",
+        "pixabay_263961",
+        "pixabay_132131",
+        "pixabay_86014",
+        "pixabay_34473",
+        "pixabay_60637",
+        "pixabay_365737",
+        "pixabay_236326",
+        "pixabay_38059"
+      ],
+      "atualizado_em": "2026-12-19T10:09:27.644103"
     }
   },
   "clipes_usados": {
@@ -1005,6 +1127,580 @@
       "query": "moonlight night clouds",
       "pagina_origem": "https://pixabay.com/videos/id-175765/",
       "usado_em": "2026-12-17T22:07:21.324081"
+    },
+    "pixabay_99388": {
+      "fonte": "pixabay",
+      "id": "99388",
+      "query": "woman confident walking evening",
+      "pagina_origem": "https://pixabay.com/videos/id-99388/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_3630": {
+      "fonte": "pixabay",
+      "id": "3630",
+      "query": "elegant woman walking city sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-3630/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_999": {
+      "fonte": "pixabay",
+      "id": "999",
+      "query": "elegant woman walking city sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-999/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_22183": {
+      "fonte": "pixabay",
+      "id": "22183",
+      "query": "sunset ocean silhouette woman",
+      "pagina_origem": "https://pixabay.com/videos/id-22183/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_158104": {
+      "fonte": "pixabay",
+      "id": "158104",
+      "query": "woman confident walking evening",
+      "pagina_origem": "https://pixabay.com/videos/id-158104/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_173330": {
+      "fonte": "pixabay",
+      "id": "173330",
+      "query": "woman looking out window rain",
+      "pagina_origem": "https://pixabay.com/videos/id-173330/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_21175": {
+      "fonte": "pixabay",
+      "id": "21175",
+      "query": "sunset ocean silhouette woman",
+      "pagina_origem": "https://pixabay.com/videos/id-21175/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_31654": {
+      "fonte": "pixabay",
+      "id": "31654",
+      "query": "elegant woman walking city sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-31654/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_11722": {
+      "fonte": "pixabay",
+      "id": "11722",
+      "query": "woman coffee window morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-11722/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_133988": {
+      "fonte": "pixabay",
+      "id": "133988",
+      "query": "woman coffee window morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-133988/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_201308": {
+      "fonte": "pixabay",
+      "id": "201308",
+      "query": "sunset ocean silhouette woman",
+      "pagina_origem": "https://pixabay.com/videos/id-201308/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_383541": {
+      "fonte": "pixabay",
+      "id": "383541",
+      "query": "sunset ocean silhouette woman",
+      "pagina_origem": "https://pixabay.com/videos/id-383541/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_3158": {
+      "fonte": "pixabay",
+      "id": "3158",
+      "query": "woman coffee window morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-3158/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_12380": {
+      "fonte": "pixabay",
+      "id": "12380",
+      "query": "woman looking out window rain",
+      "pagina_origem": "https://pixabay.com/videos/id-12380/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_39836": {
+      "fonte": "pixabay",
+      "id": "39836",
+      "query": "elegant woman walking city sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-39836/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_8756": {
+      "fonte": "pixabay",
+      "id": "8756",
+      "query": "woman looking out window rain",
+      "pagina_origem": "https://pixabay.com/videos/id-8756/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_24882": {
+      "fonte": "pixabay",
+      "id": "24882",
+      "query": "woman coffee window morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-24882/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_21782": {
+      "fonte": "pixabay",
+      "id": "21782",
+      "query": "woman confident walking evening",
+      "pagina_origem": "https://pixabay.com/videos/id-21782/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_197530": {
+      "fonte": "pixabay",
+      "id": "197530",
+      "query": "elegant woman walking city sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-197530/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_388514": {
+      "fonte": "pixabay",
+      "id": "388514",
+      "query": "autumn leaves sunlight peaceful",
+      "pagina_origem": "https://pixabay.com/videos/id-388514/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_210786": {
+      "fonte": "pixabay",
+      "id": "210786",
+      "query": "woman confident walking evening",
+      "pagina_origem": "https://pixabay.com/videos/id-210786/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_136256": {
+      "fonte": "pixabay",
+      "id": "136256",
+      "query": "woman looking out window rain",
+      "pagina_origem": "https://pixabay.com/videos/id-136256/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_138588": {
+      "fonte": "pixabay",
+      "id": "138588",
+      "query": "sunset ocean silhouette woman",
+      "pagina_origem": "https://pixabay.com/videos/id-138588/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_84970": {
+      "fonte": "pixabay",
+      "id": "84970",
+      "query": "elegant woman walking city sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-84970/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_220828": {
+      "fonte": "pixabay",
+      "id": "220828",
+      "query": "elegant woman walking city sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-220828/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_139365": {
+      "fonte": "pixabay",
+      "id": "139365",
+      "query": "woman confident walking evening",
+      "pagina_origem": "https://pixabay.com/videos/id-139365/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_5278": {
+      "fonte": "pixabay",
+      "id": "5278",
+      "query": "woman confident walking evening",
+      "pagina_origem": "https://pixabay.com/videos/id-5278/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_62249": {
+      "fonte": "pixabay",
+      "id": "62249",
+      "query": "sunset ocean silhouette woman",
+      "pagina_origem": "https://pixabay.com/videos/id-62249/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_1694": {
+      "fonte": "pixabay",
+      "id": "1694",
+      "query": "elegant woman walking city sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-1694/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_61893": {
+      "fonte": "pixabay",
+      "id": "61893",
+      "query": "woman confident walking evening",
+      "pagina_origem": "https://pixabay.com/videos/id-61893/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_322480": {
+      "fonte": "pixabay",
+      "id": "322480",
+      "query": "woman coffee window morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-322480/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_93269": {
+      "fonte": "pixabay",
+      "id": "93269",
+      "query": "woman coffee window morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-93269/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_38057": {
+      "fonte": "pixabay",
+      "id": "38057",
+      "query": "woman coffee window morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-38057/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_183960": {
+      "fonte": "pixabay",
+      "id": "183960",
+      "query": "sunset ocean silhouette woman",
+      "pagina_origem": "https://pixabay.com/videos/id-183960/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_74888": {
+      "fonte": "pixabay",
+      "id": "74888",
+      "query": "sunset ocean silhouette woman",
+      "pagina_origem": "https://pixabay.com/videos/id-74888/",
+      "usado_em": "2026-12-18T10:12:15.184782"
+    },
+    "pixabay_206272": {
+      "fonte": "pixabay",
+      "id": "206272",
+      "query": "woman silhouette sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-206272/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_10737": {
+      "fonte": "pixabay",
+      "id": "10737",
+      "query": "woman silhouette sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-10737/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_24603": {
+      "fonte": "pixabay",
+      "id": "24603",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-24603/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_342503": {
+      "fonte": "pixabay",
+      "id": "342503",
+      "query": "woman silhouette sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-342503/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_6376": {
+      "fonte": "pixabay",
+      "id": "6376",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-6376/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_212414": {
+      "fonte": "pixabay",
+      "id": "212414",
+      "query": "woman silhouette sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-212414/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_426": {
+      "fonte": "pixabay",
+      "id": "426",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-426/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_132932": {
+      "fonte": "pixabay",
+      "id": "132932",
+      "query": "woman silhouette sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-132932/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_384849": {
+      "fonte": "pixabay",
+      "id": "384849",
+      "query": "woman silhouette sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-384849/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_189214": {
+      "fonte": "pixabay",
+      "id": "189214",
+      "query": "woman walking city evening",
+      "pagina_origem": "https://pixabay.com/videos/id-189214/",
+      "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_93273": {
+      "fonte": "pixabay",
+      "id": "93273",
+      "query": "coffee cup morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-93273/",
+      "usado_em": "2026-12-18T22:11:43.849995"
+    },
+    "pixabay_216598": {
+      "fonte": "pixabay",
+      "id": "216598",
+      "query": "coffee cup morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-216598/",
+      "usado_em": "2026-12-18T22:11:43.849995"
+    },
+    "pixabay_216833": {
+      "fonte": "pixabay",
+      "id": "216833",
+      "query": "candle flame aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-216833/",
+      "usado_em": "2026-12-18T22:11:43.849995"
+    },
+    "pixabay_216597": {
+      "fonte": "pixabay",
+      "id": "216597",
+      "query": "coffee cup morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-216597/",
+      "usado_em": "2026-12-18T22:11:43.849995"
+    },
+    "pixabay_199001": {
+      "fonte": "pixabay",
+      "id": "199001",
+      "query": "coffee cup morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-199001/",
+      "usado_em": "2026-12-18T22:11:43.849995"
+    },
+    "pixabay_4101": {
+      "fonte": "pixabay",
+      "id": "4101",
+      "query": "candle flame aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-4101/",
+      "usado_em": "2026-12-18T22:11:43.849995"
+    },
+    "pixabay_123824": {
+      "fonte": "pixabay",
+      "id": "123824",
+      "query": "candle flame aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-123824/",
+      "usado_em": "2026-12-18T22:11:43.849995"
+    },
+    "pixabay_189813": {
+      "fonte": "pixabay",
+      "id": "189813",
+      "query": "coffee cup morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-189813/",
+      "usado_em": "2026-12-18T22:11:43.849995"
+    },
+    "pixabay_331030": {
+      "fonte": "pixabay",
+      "id": "331030",
+      "query": "coffee cup morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-331030/",
+      "usado_em": "2026-12-18T22:11:43.849995"
+    },
+    "pixabay_32641": {
+      "fonte": "pixabay",
+      "id": "32641",
+      "query": "woman coffee window morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-32641/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_6400": {
+      "fonte": "pixabay",
+      "id": "6400",
+      "query": "woman confident walking evening",
+      "pagina_origem": "https://pixabay.com/videos/id-6400/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_6962": {
+      "fonte": "pixabay",
+      "id": "6962",
+      "query": "woman confident walking evening",
+      "pagina_origem": "https://pixabay.com/videos/id-6962/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_186070": {
+      "fonte": "pixabay",
+      "id": "186070",
+      "query": "sunset ocean silhouette woman",
+      "pagina_origem": "https://pixabay.com/videos/id-186070/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_140111": {
+      "fonte": "pixabay",
+      "id": "140111",
+      "query": "sunset ocean silhouette woman",
+      "pagina_origem": "https://pixabay.com/videos/id-140111/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_15810": {
+      "fonte": "pixabay",
+      "id": "15810",
+      "query": "woman looking out window rain",
+      "pagina_origem": "https://pixabay.com/videos/id-15810/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_31956": {
+      "fonte": "pixabay",
+      "id": "31956",
+      "query": "elegant woman walking city sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-31956/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_43633": {
+      "fonte": "pixabay",
+      "id": "43633",
+      "query": "candle light aesthetic dark room",
+      "pagina_origem": "https://pixabay.com/videos/id-43633/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_2350": {
+      "fonte": "pixabay",
+      "id": "2350",
+      "query": "woman looking out window rain",
+      "pagina_origem": "https://pixabay.com/videos/id-2350/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_22592": {
+      "fonte": "pixabay",
+      "id": "22592",
+      "query": "woman reading book cafe warm",
+      "pagina_origem": "https://pixabay.com/videos/id-22592/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_2213": {
+      "fonte": "pixabay",
+      "id": "2213",
+      "query": "woman looking out window rain",
+      "pagina_origem": "https://pixabay.com/videos/id-2213/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_181916": {
+      "fonte": "pixabay",
+      "id": "181916",
+      "query": "woman looking out window rain",
+      "pagina_origem": "https://pixabay.com/videos/id-181916/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_139158": {
+      "fonte": "pixabay",
+      "id": "139158",
+      "query": "woman coffee window morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-139158/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_122229": {
+      "fonte": "pixabay",
+      "id": "122229",
+      "query": "woman reading book cafe warm",
+      "pagina_origem": "https://pixabay.com/videos/id-122229/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_84973": {
+      "fonte": "pixabay",
+      "id": "84973",
+      "query": "elegant woman walking city sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-84973/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_6847": {
+      "fonte": "pixabay",
+      "id": "6847",
+      "query": "woman looking out window rain",
+      "pagina_origem": "https://pixabay.com/videos/id-6847/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_275498": {
+      "fonte": "pixabay",
+      "id": "275498",
+      "query": "elegant woman walking city sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-275498/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_275633": {
+      "fonte": "pixabay",
+      "id": "275633",
+      "query": "sunset ocean silhouette woman",
+      "pagina_origem": "https://pixabay.com/videos/id-275633/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_221151": {
+      "fonte": "pixabay",
+      "id": "221151",
+      "query": "elegant woman walking city sunset",
+      "pagina_origem": "https://pixabay.com/videos/id-221151/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_42420": {
+      "fonte": "pixabay",
+      "id": "42420",
+      "query": "woman coffee window morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-42420/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_263961": {
+      "fonte": "pixabay",
+      "id": "263961",
+      "query": "woman reading book cafe warm",
+      "pagina_origem": "https://pixabay.com/videos/id-263961/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_132131": {
+      "fonte": "pixabay",
+      "id": "132131",
+      "query": "woman looking out window rain",
+      "pagina_origem": "https://pixabay.com/videos/id-132131/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_86014": {
+      "fonte": "pixabay",
+      "id": "86014",
+      "query": "woman looking out window rain",
+      "pagina_origem": "https://pixabay.com/videos/id-86014/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_34473": {
+      "fonte": "pixabay",
+      "id": "34473",
+      "query": "woman reading book cafe warm",
+      "pagina_origem": "https://pixabay.com/videos/id-34473/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_60637": {
+      "fonte": "pixabay",
+      "id": "60637",
+      "query": "autumn leaves sunlight peaceful",
+      "pagina_origem": "https://pixabay.com/videos/id-60637/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_365737": {
+      "fonte": "pixabay",
+      "id": "365737",
+      "query": "sunset ocean silhouette woman",
+      "pagina_origem": "https://pixabay.com/videos/id-365737/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_236326": {
+      "fonte": "pixabay",
+      "id": "236326",
+      "query": "woman confident walking evening",
+      "pagina_origem": "https://pixabay.com/videos/id-236326/",
+      "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_38059": {
+      "fonte": "pixabay",
+      "id": "38059",
+      "query": "woman coffee window morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-38059/",
+      "usado_em": "2026-12-19T10:09:27.642491"
     }
   },
   "roteiros_usados": []
