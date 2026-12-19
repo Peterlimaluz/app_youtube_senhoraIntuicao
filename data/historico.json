@@ -614,6 +614,27 @@
         "pixabay_38059"
       ],
       "atualizado_em": "2026-12-19T10:09:27.644103"
+    },
+    "shorts_20261219_150621": {
+      "formato": "shorts",
+      "titulo": "Quando Um Vidro de Perfume Se Quebra, Ele Marca Pela Última Vez",
+      "status": "postado",
+      "youtube_id": "og_XsZDHZyg",
+      "url_youtube": "https://youtu.be/og_XsZDHZyg",
+      "clipes_ids": [
+        "pixabay_65149",
+        "pixabay_220477",
+        "pixabay_148100",
+        "pixabay_2337",
+        "pixabay_59518",
+        "pixabay_217379",
+        "pixabay_123891",
+        "pixabay_34236",
+        "pixabay_87801",
+        "pixabay_26541",
+        "pixabay_65150"
+      ],
+      "atualizado_em": "2026-12-19T15:07:03.363982"
     }
   },
   "clipes_usados": {
@@ -1701,7 +1722,86 @@
       "query": "woman coffee window morning light",
       "pagina_origem": "https://pixabay.com/videos/id-38059/",
       "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_65149": {
+      "fonte": "pixabay",
+      "id": "65149",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-65149/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_220477": {
+      "fonte": "pixabay",
+      "id": "220477",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-220477/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_148100": {
+      "fonte": "pixabay",
+      "id": "148100",
+      "query": "elegant woman dark silhouette",
+      "pagina_origem": "https://pixabay.com/videos/id-148100/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_2337": {
+      "fonte": "pixabay",
+      "id": "2337",
+      "query": "elegant woman dark silhouette",
+      "pagina_origem": "https://pixabay.com/videos/id-2337/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_59518": {
+      "fonte": "pixabay",
+      "id": "59518",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-59518/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_217379": {
+      "fonte": "pixabay",
+      "id": "217379",
+      "query": "woman red wine glass dark",
+      "pagina_origem": "https://pixabay.com/videos/id-217379/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_123891": {
+      "fonte": "pixabay",
+      "id": "123891",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-123891/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_34236": {
+      "fonte": "pixabay",
+      "id": "34236",
+      "query": "black and white woman portrait moody",
+      "pagina_origem": "https://pixabay.com/videos/id-34236/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_87801": {
+      "fonte": "pixabay",
+      "id": "87801",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-87801/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_26541": {
+      "fonte": "pixabay",
+      "id": "26541",
+      "query": "luxury perfume bottle dark aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-26541/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_65150": {
+      "fonte": "pixabay",
+      "id": "65150",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-65150/",
+      "usado_em": "2026-12-19T15:07:03.360937"
     }
   },
-  "roteiros_usados": []
+  "roteiros_usados": [
+    "short_01_vidro_de_perfume.txt"
+  ]
 }
