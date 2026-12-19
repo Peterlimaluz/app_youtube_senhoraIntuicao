@@ -557,6 +557,25 @@
         "pixabay_189214"
       ],
       "atualizado_em": "2026-12-18T15:07:15.443415"
+    },
+    "shorts_20261218_221059": {
+      "formato": "shorts",
+      "titulo": "Quando o Cansaço Emocional Vence a Vontade de Justificar",
+      "status": "postado",
+      "youtube_id": "cR9y_zrOLjY",
+      "url_youtube": "https://youtu.be/cR9y_zrOLjY",
+      "clipes_ids": [
+        "pixabay_93273",
+        "pixabay_216598",
+        "pixabay_216833",
+        "pixabay_216597",
+        "pixabay_199001",
+        "pixabay_4101",
+        "pixabay_123824",
+        "pixabay_189813",
+        "pixabay_331030"
+      ],
+      "atualizado_em": "2026-12-18T22:11:43.851251"
     }
   },
   "clipes_usados": {
@@ -1385,6 +1404,69 @@
       "query": "woman walking city evening",
       "pagina_origem": "https://pixabay.com/videos/id-189214/",
       "usado_em": "2026-12-18T15:07:15.441802"
+    },
+    "pixabay_93273": {
+      "fonte": "pixabay",
+      "id": "93273",
+      "query": "coffee cup morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-93273/",
+      "usado_em": "2026-12-18T22:11:43.849995"
+    },
+    "pixabay_216598": {
+      "fonte": "pixabay",
+      "id": "216598",
+      "query": "coffee cup morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-216598/",
+      "usado_em": "2026-12-18T22:11:43.849995"
+    },
+    "pixabay_216833": {
+      "fonte": "pixabay",
+      "id": "216833",
+      "query": "candle flame aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-216833/",
+      "usado_em": "2026-12-18T22:11:43.849995"
+    },
+    "pixabay_216597": {
+      "fonte": "pixabay",
+      "id": "216597",
+      "query": "coffee cup morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-216597/",
+      "usado_em": "2026-12-18T22:11:43.849995"
+    },
+    "pixabay_199001": {
+      "fonte": "pixabay",
+      "id": "199001",
+      "query": "coffee cup morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-199001/",
+      "usado_em": "2026-12-18T22:11:43.849995"
+    },
+    "pixabay_4101": {
+      "fonte": "pixabay",
+      "id": "4101",
+      "query": "candle flame aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-4101/",
+      "usado_em": "2026-12-18T22:11:43.849995"
+    },
+    "pixabay_123824": {
+      "fonte": "pixabay",
+      "id": "123824",
+      "query": "candle flame aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-123824/",
+      "usado_em": "2026-12-18T22:11:43.849995"
+    },
+    "pixabay_189813": {
+      "fonte": "pixabay",
+      "id": "189813",
+      "query": "coffee cup morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-189813/",
+      "usado_em": "2026-12-18T22:11:43.849995"
+    },
+    "pixabay_331030": {
+      "fonte": "pixabay",
+      "id": "331030",
+      "query": "coffee cup morning light",
+      "pagina_origem": "https://pixabay.com/videos/id-331030/",
+      "usado_em": "2026-12-18T22:11:43.849995"
     }
   },
   "roteiros_usados": []
