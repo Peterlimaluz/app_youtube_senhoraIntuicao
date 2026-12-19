@@ -16,62 +16,78 @@
       "pixabay"
     ],
     "queries_longo": [
-      "woman coffee window morning light",
-      "elegant woman walking city sunset",
-      "woman looking out window rain",
-      "sunset ocean silhouette woman",
-      "woman reading book cafe warm",
-      "candle light aesthetic dark room",
-      "autumn leaves sunlight peaceful",
-      "woman confident walking evening"
+      "elegant woman black dress night city",
+      "woman holding red wine glass dark",
+      "black and white portrait elegant woman",
+      "luxury perfume bottle amber dark aesthetic",
+      "woman silhouette window rain night",
+      "sunset ocean calm silhouette woman",
+      "candle light dark room warm aesthetic",
+      "woman coffee cup morning light aesthetic",
+      "night city lights car window rain",
+      "confident woman walking luxury hotel"
     ],
     "queries_short": [
-      "woman silhouette sunset",
-      "coffee cup morning light",
-      "rain window aesthetic night",
-      "woman walking city evening",
-      "flowers sunlight aesthetic",
-      "ocean waves sunset calm",
-      "candle flame aesthetic",
-      "woman looking window peaceful"
+      "elegant woman dark silhouette",
+      "woman red wine glass dark",
+      "black and white woman portrait moody",
+      "luxury perfume bottle dark aesthetic",
+      "rain window night bokeh aesthetic",
+      "ocean sunset silhouette calm",
+      "candle flame dark warm",
+      "woman coffee cup aesthetic top view"
     ],
     "tags_obrigatorias": [
       "woman",
       "female",
-      "coffee",
+      "wine",
+      "candle",
       "sunset",
       "rain",
       "window",
-      "candle",
       "ocean",
-      "city",
-      "flower",
-      "book",
-      "morning",
-      "silhouette"
+      "perfume",
+      "coffee",
+      "night",
+      "silhouette",
+      "dress",
+      "elegant",
+      "fashion"
     ],
     "tags_bloqueadas_extras": [
+      "man",
+      "male",
+      "boy",
+      "guy",
+      "beard",
+      "gentleman",
+      "businessman",
+      "dog",
+      "pug",
+      "puppy",
       "bikini",
       "lingerie",
       "party",
-      "club"
+      "club",
+      "sport",
+      "car race"
     ],
     "duracao_min_clipe_seg": 5,
     "largura_min_px": 720
   },
   "edicao": {
     "fps": 30,
-    "duracao_corte_longo_seg": 5.0,
-    "qtd_clipes_longo": 18,
+    "duracao_corte_longo_seg": 4.5,
+    "qtd_clipes_longo": 20,
     "duracao_corte_short_seg": 3.5,
     "qtd_clipes_short": 9,
-    "filtro_cor": "eq=contrast=1.10:brightness=-0.01:saturation=1.06",
+    "filtro_cor": "eq=contrast=1.16:brightness=-0.04:saturation=0.90",
     "aplicar_vinheta": true,
     "fator_velocidade": 1.0,
     "marca_dagua": "assets/logo.png",
     "pasta_musicas": "assets/musicas",
-    "volume_musica_com_voz": 0.14,
-    "volume_musica_sem_voz": 0.45
+    "volume_musica_com_voz": 0.12,
+    "volume_musica_sem_voz": 0.42
   },
   "narracao": {
     "ativar_edge_tts": true,
@@ -98,17 +114,22 @@
     "selo": "SENHORA INTUIÇÃO"
   },
   "roteiro": {
-    "diretrizes": "Escreva reflexões maduras, elegantes e diretas para mulheres sobre intuição, amor-próprio, limites emocionais, reciprocidade e maturidade afetiva. Traga situações cotidianas reconhecíveis (mensagens ignoradas, desculpas repetidas, desgaste de tentar convencer alguém). Tom firme, acolhedor e sofisticado — nunca vulgar nem agressivo.",
+    "diretrizes": "Escreva exatamente com o DNA editorial da marca Senhora Intuição: feminina, elegante, perspicaz, com frases marcantes e o famoso 'tapa de luva de pelica' (sem vulgaridade e sem autoajuda fofa ou genérica). Alterne entre 5 formatos validados sem repetir seguido: (1) ALEGORIA COM VIRADA FINAL (comece com uma metáfora visual como vidro de perfume, água do mar, espelho ou relógio e feche com 'E isso nunca foi sobre...'), (2) INTUIÇÃO E SENSIBILIDADE ESPIRITUAL (ler a frequência das pessoas, sinais antes das provas, o silêncio que revela intenções), (3) CONFRONTO ELEGANTE (parar de aceitar migalhas, não confundir saudade com destino, não contar suas feridas para quem pode usá-las contra você), (4) INDEPENDÊNCIA, PAZ E DINHEIRO (focar na própria prosperidade, ambição por uma vida tranquila, construir seu império emocional), (5) LISTA DIRETA DE VERDADES DA MATURIDADE (para vídeos longos: 5 a 7 verdades secas que mudam a postura da mulher). Encerre sempre com uma frase curta que convide a salvar ou comentar (ex: 'Salve para reler quando a saudade tentar te enganar' ou 'Comente se a sua intuição já te avisou antes').",
     "exemplos_titulo": [
-      "3 Sinais Claros de Que Você Está Carregando a Relação Sozinha",
-      "O Dia em Que Você Para de Explicar o Óbvio e Muda Tudo",
-      "Por Que a Mulher Segura Não Disputa Atenção Com Ninguém"
+      "Quando o Perfume Quebra, Ele Marca Pela Última Vez",
+      "Por Que a Mulher Sábia Não Conta Suas Feridas Para Qualquer Um",
+      "Você Não Engana Uma Mulher Com Intuição Afiada",
+      "Há Portas Que Não Devem Ser Reabertas Só Por Saudade",
+      "5 Verdades Que Mudam Sua Postura Quando Você Decide Enriquecer em Paz"
     ],
     "palavras_evitar_titulo": [
       "oculto",
       "oculta",
       "secreto",
       "secreta",
+      "segredo",
+      "silencioso",
+      "silenciosa",
       "misterioso"
     ]
   },
@@ -124,9 +145,10 @@
       "senhora intuicao",
       "intuicao feminina",
       "amor proprio",
-      "autoestima",
+      "autoestima feminina",
       "relacionamentos",
-      "inteligencia emocional"
+      "inteligencia emocional",
+      "maturidade emocional"
     ]
   }
 }
