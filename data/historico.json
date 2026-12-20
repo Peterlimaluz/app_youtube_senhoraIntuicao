@@ -614,6 +614,90 @@
         "pixabay_38059"
       ],
       "atualizado_em": "2026-12-19T10:09:27.644103"
+    },
+    "shorts_20261219_150621": {
+      "formato": "shorts",
+      "titulo": "Quando Um Vidro de Perfume Se Quebra, Ele Marca Pela Última Vez",
+      "status": "postado",
+      "youtube_id": "og_XsZDHZyg",
+      "url_youtube": "https://youtu.be/og_XsZDHZyg",
+      "clipes_ids": [
+        "pixabay_65149",
+        "pixabay_220477",
+        "pixabay_148100",
+        "pixabay_2337",
+        "pixabay_59518",
+        "pixabay_217379",
+        "pixabay_123891",
+        "pixabay_34236",
+        "pixabay_87801",
+        "pixabay_26541",
+        "pixabay_65150"
+      ],
+      "atualizado_em": "2026-12-19T15:07:03.363982"
+    },
+    "shorts_20261219_220602": {
+      "formato": "shorts",
+      "titulo": "O Sal do Mar É o Que Protege a Sua Liberdade",
+      "status": "postado",
+      "youtube_id": "bRxuJIcn9Uc",
+      "url_youtube": "https://youtu.be/bRxuJIcn9Uc",
+      "clipes_ids": [
+        "pixabay_51759",
+        "pixabay_179362",
+        "pixabay_84910",
+        "pixabay_204307",
+        "pixabay_99246",
+        "pixabay_135376",
+        "pixabay_8427",
+        "pixabay_9563",
+        "pixabay_103790",
+        "pixabay_111522",
+        "pixabay_81918"
+      ],
+      "atualizado_em": "2026-12-19T22:07:14.952243"
+    },
+    "longo_20261220_100640": {
+      "formato": "longo",
+      "titulo": "Por Que a Mulher Sábia Nunca Conta Todas as Suas Feridas",
+      "status": "postado",
+      "youtube_id": "d0-3JZyf2fc",
+      "url_youtube": "https://youtu.be/d0-3JZyf2fc",
+      "clipes_ids": [
+        "pixabay_336755",
+        "pixabay_132766",
+        "pixabay_215246",
+        "pixabay_120944",
+        "pixabay_159686",
+        "pixabay_125627",
+        "pixabay_14628",
+        "pixabay_78",
+        "pixabay_6456",
+        "pixabay_28236",
+        "pixabay_264525",
+        "pixabay_241122",
+        "pixabay_337459",
+        "pixabay_16224",
+        "pixabay_275983",
+        "pixabay_69435",
+        "pixabay_51326",
+        "pixabay_21116",
+        "pixabay_14385",
+        "pixabay_4882",
+        "pixabay_264939",
+        "pixabay_134",
+        "pixabay_258132",
+        "pixabay_250395",
+        "pixabay_174773",
+        "pixabay_51212",
+        "pixabay_190486",
+        "pixabay_142399",
+        "pixabay_218646",
+        "pixabay_212404",
+        "pixabay_225661",
+        "pixabay_227085"
+      ],
+      "atualizado_em": "2026-12-20T10:10:33.334421"
     }
   },
   "clipes_usados": {
@@ -1701,7 +1785,389 @@
       "query": "woman coffee window morning light",
       "pagina_origem": "https://pixabay.com/videos/id-38059/",
       "usado_em": "2026-12-19T10:09:27.642491"
+    },
+    "pixabay_65149": {
+      "fonte": "pixabay",
+      "id": "65149",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-65149/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_220477": {
+      "fonte": "pixabay",
+      "id": "220477",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-220477/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_148100": {
+      "fonte": "pixabay",
+      "id": "148100",
+      "query": "elegant woman dark silhouette",
+      "pagina_origem": "https://pixabay.com/videos/id-148100/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_2337": {
+      "fonte": "pixabay",
+      "id": "2337",
+      "query": "elegant woman dark silhouette",
+      "pagina_origem": "https://pixabay.com/videos/id-2337/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_59518": {
+      "fonte": "pixabay",
+      "id": "59518",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-59518/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_217379": {
+      "fonte": "pixabay",
+      "id": "217379",
+      "query": "woman red wine glass dark",
+      "pagina_origem": "https://pixabay.com/videos/id-217379/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_123891": {
+      "fonte": "pixabay",
+      "id": "123891",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-123891/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_34236": {
+      "fonte": "pixabay",
+      "id": "34236",
+      "query": "black and white woman portrait moody",
+      "pagina_origem": "https://pixabay.com/videos/id-34236/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_87801": {
+      "fonte": "pixabay",
+      "id": "87801",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-87801/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_26541": {
+      "fonte": "pixabay",
+      "id": "26541",
+      "query": "luxury perfume bottle dark aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-26541/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_65150": {
+      "fonte": "pixabay",
+      "id": "65150",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-65150/",
+      "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_51759": {
+      "fonte": "pixabay",
+      "id": "51759",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-51759/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_179362": {
+      "fonte": "pixabay",
+      "id": "179362",
+      "query": "rain window night bokeh aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-179362/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_84910": {
+      "fonte": "pixabay",
+      "id": "84910",
+      "query": "rain window night bokeh aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-84910/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_204307": {
+      "fonte": "pixabay",
+      "id": "204307",
+      "query": "rain window night bokeh aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-204307/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_99246": {
+      "fonte": "pixabay",
+      "id": "99246",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-99246/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_135376": {
+      "fonte": "pixabay",
+      "id": "135376",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-135376/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_8427": {
+      "fonte": "pixabay",
+      "id": "8427",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-8427/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_9563": {
+      "fonte": "pixabay",
+      "id": "9563",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-9563/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_103790": {
+      "fonte": "pixabay",
+      "id": "103790",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-103790/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_111522": {
+      "fonte": "pixabay",
+      "id": "111522",
+      "query": "rain window night bokeh aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-111522/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_81918": {
+      "fonte": "pixabay",
+      "id": "81918",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-81918/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_336755": {
+      "fonte": "pixabay",
+      "id": "336755",
+      "query": "elegant woman black dress night city",
+      "pagina_origem": "https://pixabay.com/videos/id-336755/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_132766": {
+      "fonte": "pixabay",
+      "id": "132766",
+      "query": "candle light dark room warm aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-132766/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_215246": {
+      "fonte": "pixabay",
+      "id": "215246",
+      "query": "elegant woman black dress night city",
+      "pagina_origem": "https://pixabay.com/videos/id-215246/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_120944": {
+      "fonte": "pixabay",
+      "id": "120944",
+      "query": "candle light dark room warm aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-120944/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_159686": {
+      "fonte": "pixabay",
+      "id": "159686",
+      "query": "candle light dark room warm aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-159686/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_125627": {
+      "fonte": "pixabay",
+      "id": "125627",
+      "query": "night city lights car window rain",
+      "pagina_origem": "https://pixabay.com/videos/id-125627/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_14628": {
+      "fonte": "pixabay",
+      "id": "14628",
+      "query": "woman holding red wine glass dark",
+      "pagina_origem": "https://pixabay.com/videos/id-14628/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_78": {
+      "fonte": "pixabay",
+      "id": "78",
+      "query": "night city lights car window rain",
+      "pagina_origem": "https://pixabay.com/videos/id-78/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_6456": {
+      "fonte": "pixabay",
+      "id": "6456",
+      "query": "elegant woman black dress night city",
+      "pagina_origem": "https://pixabay.com/videos/id-6456/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_28236": {
+      "fonte": "pixabay",
+      "id": "28236",
+      "query": "night city lights car window rain",
+      "pagina_origem": "https://pixabay.com/videos/id-28236/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_264525": {
+      "fonte": "pixabay",
+      "id": "264525",
+      "query": "elegant woman black dress night city",
+      "pagina_origem": "https://pixabay.com/videos/id-264525/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_241122": {
+      "fonte": "pixabay",
+      "id": "241122",
+      "query": "sunset ocean calm silhouette woman",
+      "pagina_origem": "https://pixabay.com/videos/id-241122/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_337459": {
+      "fonte": "pixabay",
+      "id": "337459",
+      "query": "elegant woman black dress night city",
+      "pagina_origem": "https://pixabay.com/videos/id-337459/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_16224": {
+      "fonte": "pixabay",
+      "id": "16224",
+      "query": "night city lights car window rain",
+      "pagina_origem": "https://pixabay.com/videos/id-16224/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_275983": {
+      "fonte": "pixabay",
+      "id": "275983",
+      "query": "sunset ocean calm silhouette woman",
+      "pagina_origem": "https://pixabay.com/videos/id-275983/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_69435": {
+      "fonte": "pixabay",
+      "id": "69435",
+      "query": "woman coffee cup morning light aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-69435/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_51326": {
+      "fonte": "pixabay",
+      "id": "51326",
+      "query": "woman coffee cup morning light aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-51326/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_21116": {
+      "fonte": "pixabay",
+      "id": "21116",
+      "query": "night city lights car window rain",
+      "pagina_origem": "https://pixabay.com/videos/id-21116/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_14385": {
+      "fonte": "pixabay",
+      "id": "14385",
+      "query": "night city lights car window rain",
+      "pagina_origem": "https://pixabay.com/videos/id-14385/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_4882": {
+      "fonte": "pixabay",
+      "id": "4882",
+      "query": "woman coffee cup morning light aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-4882/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_264939": {
+      "fonte": "pixabay",
+      "id": "264939",
+      "query": "sunset ocean calm silhouette woman",
+      "pagina_origem": "https://pixabay.com/videos/id-264939/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_134": {
+      "fonte": "pixabay",
+      "id": "134",
+      "query": "woman coffee cup morning light aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-134/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_258132": {
+      "fonte": "pixabay",
+      "id": "258132",
+      "query": "woman silhouette window rain night",
+      "pagina_origem": "https://pixabay.com/videos/id-258132/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_250395": {
+      "fonte": "pixabay",
+      "id": "250395",
+      "query": "woman silhouette window rain night",
+      "pagina_origem": "https://pixabay.com/videos/id-250395/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_174773": {
+      "fonte": "pixabay",
+      "id": "174773",
+      "query": "woman silhouette window rain night",
+      "pagina_origem": "https://pixabay.com/videos/id-174773/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_51212": {
+      "fonte": "pixabay",
+      "id": "51212",
+      "query": "woman coffee cup morning light aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-51212/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_190486": {
+      "fonte": "pixabay",
+      "id": "190486",
+      "query": "elegant woman black dress night city",
+      "pagina_origem": "https://pixabay.com/videos/id-190486/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_142399": {
+      "fonte": "pixabay",
+      "id": "142399",
+      "query": "sunset ocean calm silhouette woman",
+      "pagina_origem": "https://pixabay.com/videos/id-142399/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_218646": {
+      "fonte": "pixabay",
+      "id": "218646",
+      "query": "woman silhouette window rain night",
+      "pagina_origem": "https://pixabay.com/videos/id-218646/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_212404": {
+      "fonte": "pixabay",
+      "id": "212404",
+      "query": "elegant woman black dress night city",
+      "pagina_origem": "https://pixabay.com/videos/id-212404/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_225661": {
+      "fonte": "pixabay",
+      "id": "225661",
+      "query": "elegant woman black dress night city",
+      "pagina_origem": "https://pixabay.com/videos/id-225661/",
+      "usado_em": "2026-12-20T10:10:33.330375"
+    },
+    "pixabay_227085": {
+      "fonte": "pixabay",
+      "id": "227085",
+      "query": "black and white portrait elegant woman",
+      "pagina_origem": "https://pixabay.com/videos/id-227085/",
+      "usado_em": "2026-12-20T10:10:33.330375"
     }
   },
-  "roteiros_usados": []
+  "roteiros_usados": [
+    "short_01_vidro_de_perfume.txt",
+    "short_02_agua_do_mar_liberdade.txt",
+    "longo_01_nao_conte_suas_feridas.txt"
+  ]
 }
