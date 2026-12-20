@@ -1,154 +1,41 @@
 {
   "canal": {
     "nome": "Senhora Intuição",
-    "nicho": "psicologia_feminina_intuicao_amor_proprio_limites_e_relacionamentos_saudaveis",
+    "nicho": "psicologia_feminina_intuicao_amor_proprio_e_forca_feminina",
     "categoria_youtube": "22",
     "idioma": "pt-BR",
     "privacidade_padrao": "public"
   },
   "limites": {
-    "max_longos_dia": 1,
-    "max_shorts_dia": 2
+    "max_longos_dia": 0,
+    "max_shorts_dia": 3
   },
-  "captura": {
-    "fontes": [
-      "pexels",
-      "pixabay"
-    ],
-    "queries_longo": [
-      "elegant woman black dress night city",
-      "woman holding red wine glass dark",
-      "black and white portrait elegant woman",
-      "luxury perfume bottle amber dark aesthetic",
-      "woman silhouette window rain night",
-      "sunset ocean calm silhouette woman",
-      "candle light dark room warm aesthetic",
-      "woman coffee cup morning light aesthetic",
-      "night city lights car window rain",
-      "confident woman walking luxury hotel"
-    ],
-    "queries_short": [
-      "elegant woman dark silhouette",
-      "woman red wine glass dark",
-      "black and white woman portrait moody",
-      "luxury perfume bottle dark aesthetic",
-      "rain window night bokeh aesthetic",
-      "ocean sunset silhouette calm",
-      "candle flame dark warm",
-      "woman coffee cup aesthetic top view"
-    ],
-    "tags_obrigatorias": [
-      "woman",
-      "female",
-      "wine",
-      "candle",
-      "sunset",
-      "rain",
-      "window",
-      "ocean",
-      "perfume",
-      "coffee",
-      "night",
-      "silhouette",
-      "dress",
-      "elegant",
-      "fashion"
-    ],
-    "tags_bloqueadas_extras": [
-      "man",
-      "male",
-      "boy",
-      "guy",
-      "beard",
-      "gentleman",
-      "businessman",
-      "dog",
-      "pug",
-      "puppy",
-      "bikini",
-      "lingerie",
-      "party",
-      "club",
-      "sport",
-      "car race"
-    ],
-    "duracao_min_clipe_seg": 5,
-    "largura_min_px": 720
-  },
-  "edicao": {
-    "fps": 30,
-    "duracao_corte_longo_seg": 4.5,
-    "qtd_clipes_longo": 20,
-    "duracao_corte_short_seg": 3.5,
-    "qtd_clipes_short": 9,
-    "filtro_cor": "eq=contrast=1.16:brightness=-0.04:saturation=0.90",
-    "aplicar_vinheta": true,
-    "fator_velocidade": 1.0,
-    "marca_dagua": "assets/logo.png",
-    "pasta_musicas": "assets/musicas",
-    "volume_musica_com_voz": 0.12,
-    "volume_musica_sem_voz": 0.42
-  },
-  "narracao": {
-    "ativar_edge_tts": true,
-    "voz_edge_tts": "pt-BR-FranciscaNeural",
-    "pasta_roteiros": "content/roteiros"
-  },
-  "legendas": {
-    "ativar": true,
-    "fonte": "DejaVu Sans",
-    "tamanho_short": 84,
-    "tamanho_longo": 56,
-    "max_palavras_short": 3,
-    "max_palavras_longo": 6,
-    "caixa_alta_short": true,
-    "karaoke_short": true,
-    "cor_primaria": "&H00FFFFFF",
-    "cor_destaque": "&H0099C8FF",
-    "cor_contorno": "&H00000000",
-    "margem_inferior_short": 620,
-    "margem_inferior_longo": 90
-  },
-  "thumbnail": {
-    "cor_destaque": "#E8B4B8",
-    "selo": "SENHORA INTUIÇÃO"
-  },
-  "roteiro": {
-    "diretrizes": "Escreva exatamente com o DNA editorial da marca Senhora Intuição: feminina, elegante, perspicaz, com frases marcantes e o famoso 'tapa de luva de pelica' (sem vulgaridade e sem autoajuda fofa ou genérica). Alterne entre 5 formatos validados sem repetir seguido: (1) ALEGORIA COM VIRADA FINAL (comece com uma metáfora visual como vidro de perfume, água do mar, espelho ou relógio e feche com 'E isso nunca foi sobre...'), (2) INTUIÇÃO E SENSIBILIDADE ESPIRITUAL (ler a frequência das pessoas, sinais antes das provas, o silêncio que revela intenções), (3) CONFRONTO ELEGANTE (parar de aceitar migalhas, não confundir saudade com destino, não contar suas feridas para quem pode usá-las contra você), (4) INDEPENDÊNCIA, PAZ E DINHEIRO (focar na própria prosperidade, ambição por uma vida tranquila, construir seu império emocional), (5) LISTA DIRETA DE VERDADES DA MATURIDADE (para vídeos longos: 5 a 7 verdades secas que mudam a postura da mulher). Encerre sempre com uma frase curta que convide a salvar ou comentar (ex: 'Salve para reler quando a saudade tentar te enganar' ou 'Comente se a sua intuição já te avisou antes').",
-    "exemplos_titulo": [
-      "Quando o Perfume Quebra, Ele Marca Pela Última Vez",
-      "Por Que a Mulher Sábia Não Conta Suas Feridas Para Qualquer Um",
-      "Você Não Engana Uma Mulher Com Intuição Afiada",
-      "Há Portas Que Não Devem Ser Reabertas Só Por Saudade",
-      "5 Verdades Que Mudam Sua Postura Quando Você Decide Enriquecer em Paz"
-    ],
-    "palavras_evitar_titulo": [
-      "oculto",
-      "oculta",
-      "secreto",
-      "secreta",
-      "segredo",
-      "silencioso",
-      "silenciosa",
-      "misterioso"
-    ]
+  "tiktok_oficial": {
+    "perfil_url": "https://www.tiktok.com/@senhoraintuicao",
+    "ordem_captura": "mais_antigos_primeiro",
+    "duracao_min_seg": 4,
+    "duracao_max_short_seg": 59,
+    "limiar_similaridade_frase": 0.72,
+    "manter_audio_original": true,
+    "pasta_musicas_alternativas": "assets/musicas",
+    "volume_musica_alternativa": 0.35
   },
   "metadados": {
-    "descricao_rodape": "Inscreva-se no Senhora Intuição para reflexões diárias sobre intuição feminina, amor-próprio, relacionamentos saudáveis e inteligência emocional.",
+    "descricao_rodape": "Inscreva-se no Senhora Intuição para reflexões diárias sobre força feminina, intuição, amor-próprio e maturidade emocional.",
     "hashtags_shorts": [
       "#Shorts",
+      "#senhoraintuicao",
       "#intuicao",
-      "#amorproprio",
-      "#relacionamentos"
+      "#amorproprio"
     ],
     "tags_base": [
       "senhora intuicao",
+      "forca feminina",
       "intuicao feminina",
       "amor proprio",
       "autoestima feminina",
       "relacionamentos",
-      "inteligencia emocional",
-      "maturidade emocional"
+      "reflexao"
     ]
   }
 }

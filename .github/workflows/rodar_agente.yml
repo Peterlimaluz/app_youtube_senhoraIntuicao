@@ -1,12 +1,12 @@
-name: Agente Canal Dark YouTube
+name: Agente Senhora Intuição (TikTok Oficial -> YouTube Shorts)
 
 on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "Tipo de vídeo para gerar agora (auto, longo, short)"
+        description: "Tipo de vídeo (auto ou short)"
         required: false
-        default: "auto"
+        default: "short"
 
 permissions:
   contents: write
@@ -20,8 +20,6 @@ jobs:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       YT_PRIVACY_STATUS: "public"
@@ -38,14 +36,14 @@ jobs:
       - name: Instalar dependências
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          sudo apt-get install -y ffmpeg
           python -m pip install --upgrade pip
           pip install -r requirements.txt
+          pip install --upgrade yt-dlp
 
       - name: Executar agente
         run: |
-          MODO="${{ github.event.inputs.modo || 'auto' }}"
-          python main.py --modo "$MODO"
+          python main.py --modo "${{ github.event.inputs.modo || 'short' }}"
 
       - name: Salvar historico.json atualizado
         run: |
