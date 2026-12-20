@@ -635,6 +635,27 @@
         "pixabay_65150"
       ],
       "atualizado_em": "2026-12-19T15:07:03.363982"
+    },
+    "shorts_20261219_220602": {
+      "formato": "shorts",
+      "titulo": "O Sal do Mar É o Que Protege a Sua Liberdade",
+      "status": "postado",
+      "youtube_id": "bRxuJIcn9Uc",
+      "url_youtube": "https://youtu.be/bRxuJIcn9Uc",
+      "clipes_ids": [
+        "pixabay_51759",
+        "pixabay_179362",
+        "pixabay_84910",
+        "pixabay_204307",
+        "pixabay_99246",
+        "pixabay_135376",
+        "pixabay_8427",
+        "pixabay_9563",
+        "pixabay_103790",
+        "pixabay_111522",
+        "pixabay_81918"
+      ],
+      "atualizado_em": "2026-12-19T22:07:14.952243"
     }
   },
   "clipes_usados": {
@@ -1799,9 +1820,87 @@
       "query": "candle flame dark warm",
       "pagina_origem": "https://pixabay.com/videos/id-65150/",
       "usado_em": "2026-12-19T15:07:03.360937"
+    },
+    "pixabay_51759": {
+      "fonte": "pixabay",
+      "id": "51759",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-51759/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_179362": {
+      "fonte": "pixabay",
+      "id": "179362",
+      "query": "rain window night bokeh aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-179362/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_84910": {
+      "fonte": "pixabay",
+      "id": "84910",
+      "query": "rain window night bokeh aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-84910/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_204307": {
+      "fonte": "pixabay",
+      "id": "204307",
+      "query": "rain window night bokeh aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-204307/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_99246": {
+      "fonte": "pixabay",
+      "id": "99246",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-99246/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_135376": {
+      "fonte": "pixabay",
+      "id": "135376",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-135376/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_8427": {
+      "fonte": "pixabay",
+      "id": "8427",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-8427/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_9563": {
+      "fonte": "pixabay",
+      "id": "9563",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-9563/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_103790": {
+      "fonte": "pixabay",
+      "id": "103790",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-103790/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_111522": {
+      "fonte": "pixabay",
+      "id": "111522",
+      "query": "rain window night bokeh aesthetic",
+      "pagina_origem": "https://pixabay.com/videos/id-111522/",
+      "usado_em": "2026-12-19T22:07:14.947527"
+    },
+    "pixabay_81918": {
+      "fonte": "pixabay",
+      "id": "81918",
+      "query": "candle flame dark warm",
+      "pagina_origem": "https://pixabay.com/videos/id-81918/",
+      "usado_em": "2026-12-19T22:07:14.947527"
     }
   },
   "roteiros_usados": [
-    "short_01_vidro_de_perfume.txt"
+    "short_01_vidro_de_perfume.txt",
+    "short_02_agua_do_mar_liberdade.txt"
   ]
 }
