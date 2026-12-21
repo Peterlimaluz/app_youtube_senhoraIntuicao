@@ -710,6 +710,18 @@
       "youtube_id": "EdaQefyKG58",
       "url_youtube": "https://youtu.be/EdaQefyKG58",
       "atualizado_em": "2026-12-21T01:35:47.218581"
+    },
+    "tiktok_7530118466922188088": {
+      "formato": "shorts",
+      "tiktok_id": "7530118466922188088",
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7530118466922188088",
+      "frase_original": "❤️‍🔥 #motivacional #viraltiktok #mulheresempoderadas",
+      "titulo": "A maturidade de não negociar a própria paz",
+      "descricao_unica": "Escolher a si mesma não é egoísmo, é o padrão que você define para quem quer ficar. Qual limite você aprendeu a colocar este mês?",
+      "status": "postado",
+      "youtube_id": "oq8ozjZoUoY",
+      "url_youtube": "https://youtu.be/oq8ozjZoUoY",
+      "atualizado_em": "2026-12-21T10:06:47.987295"
     }
   },
   "clipes_usados": {
@@ -2187,6 +2199,11 @@
       "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7530118012100152582",
       "youtube_id": "EdaQefyKG58",
       "usado_em": "2026-12-21T01:35:47.218581"
+    },
+    "7530118466922188088": {
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7530118466922188088",
+      "youtube_id": "oq8ozjZoUoY",
+      "usado_em": "2026-12-21T10:06:47.987295"
     }
   },
   "tiktok_ids_ignorados": {},
