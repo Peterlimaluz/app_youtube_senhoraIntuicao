@@ -698,6 +698,18 @@
         "pixabay_227085"
       ],
       "atualizado_em": "2026-12-20T10:10:33.334421"
+    },
+    "tiktok_7530118012100152582": {
+      "formato": "shorts",
+      "tiktok_id": "7530118012100152582",
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7530118012100152582",
+      "frase_original": "🚀  #motivacional #mulheresempoderadas #viraltiktok",
+      "titulo": "A arte de escolher a paz em vez da insistência",
+      "descricao_unica": "Proteger sua energia é o ato mais maduro que você pode ter por si mesma. Deixe nos comentários qual limite você decidiu priorizar hoje.",
+      "status": "postado",
+      "youtube_id": "EdaQefyKG58",
+      "url_youtube": "https://youtu.be/EdaQefyKG58",
+      "atualizado_em": "2026-12-21T01:35:47.218581"
     }
   },
   "clipes_usados": {
@@ -2169,5 +2181,14 @@
     "short_01_vidro_de_perfume.txt",
     "short_02_agua_do_mar_liberdade.txt",
     "longo_01_nao_conte_suas_feridas.txt"
-  ]
+  ],
+  "tiktok_ids_usados": {
+    "7530118012100152582": {
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7530118012100152582",
+      "youtube_id": "EdaQefyKG58",
+      "usado_em": "2026-12-21T01:35:47.218581"
+    }
+  },
+  "tiktok_ids_ignorados": {},
+  "frases_usadas": []
 }
