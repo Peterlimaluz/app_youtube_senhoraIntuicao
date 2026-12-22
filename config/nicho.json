@@ -1,41 +1,97 @@
 {
   "canal": {
     "nome": "Senhora Intuição",
-    "nicho": "psicologia_feminina_intuicao_amor_proprio_e_forca_feminina",
+    "handle": "@SenhoraIntuição",
+    "nicho": "psicologia_feminina_intuicao_amor_proprio_limites_e_maturidade_emocional",
     "categoria_youtube": "22",
     "idioma": "pt-BR",
     "privacidade_padrao": "public"
   },
   "limites": {
-    "max_longos_dia": 0,
-    "max_shorts_dia": 3
+    "max_longos_dia": 1,
+    "max_shorts_dia": 1
+  },
+  "supabase": {
+    "ativar": true,
+    "bucket": "senhora_intuicao",
+    "pastas": [
+      "01_solitude_reflection",
+      "02_calm_rituals",
+      "03_rain_dusk_depth",
+      "04_freedom_peace",
+      "05_minimalist_luxury"
+    ],
+    "pasta_musicas": "musicas",
+    "cooldown_dias": 10
   },
   "tiktok_oficial": {
     "perfil_url": "https://www.tiktok.com/@senhoraintuicao",
-    "ordem_captura": "mais_antigos_primeiro",
-    "duracao_min_seg": 4,
+    "ordem_captura": "mais_recentes_primeiro",
+    "usar_gemini_vision_para_titulo": true,
+    "duracao_min_seg": 5,
     "duracao_max_short_seg": 59,
     "limiar_similaridade_frase": 0.72,
     "manter_audio_original": true,
     "pasta_musicas_alternativas": "assets/musicas",
-    "volume_musica_alternativa": 0.35
+    "volume_musica_alternativa": 0.3
+  },
+  "narracao": {
+    "ativar_edge_tts": true,
+    "voz_edge_tts": "pt-BR-FranciscaNeural",
+    "velocidade": "-4%",
+    "tom": "-1Hz",
+    "pasta_roteiros": "content/roteiros"
+  },
+  "edicao": {
+    "fps": 30,
+    "resolucao_longo": [
+      1920,
+      1080
+    ],
+    "duracao_alvo_longo_seg": 540,
+    "filtro_cor": "eq=contrast=1.08:brightness=-0.03:saturation=0.92",
+    "volume_musica_com_voz": 0.14,
+    "marca_dagua": "assets/logo.png"
+  },
+  "thumbnail": {
+    "resolucao": [
+      1280,
+      720
+    ],
+    "cor_destaque": "#D4AF77",
+    "cor_vinho": "#8E1F38",
+    "cor_texto": "#F8F3EC",
+    "selo": "SENHORA INTUIÇÃO"
+  },
+  "roteiro": {
+    "palavras_longo_min": 1150,
+    "palavras_longo_max": 1550,
+    "pilares_femininos": [
+      "limites_emocionais_sem_culpa",
+      "intuicao_feminina_e_sinais_ocultos",
+      "cuidar_de_todos_e_esquecer_de_si",
+      "silencio_elegante_e_postura",
+      "sair_de_relacoes_unilaterais"
+    ]
   },
   "metadados": {
-    "descricao_rodape": "Inscreva-se no Senhora Intuição para reflexões diárias sobre força feminina, intuição, amor-próprio e maturidade emocional.",
+    "descricao_rodape": "Inscreva-se no Senhora Intuição para conversas profundas sobre psicologia feminina, intuição, amor-próprio, limites emocionais e maturidade nos relacionamentos.",
     "hashtags_shorts": [
       "#Shorts",
       "#senhoraintuicao",
-      "#intuicao",
-      "#amorproprio"
+      "#psicologiafeminina",
+      "#amorproprio",
+      "#intuicao"
     ],
     "tags_base": [
       "senhora intuicao",
-      "forca feminina",
-      "intuicao feminina",
-      "amor proprio",
+      "psicologia feminina",
       "autoestima feminina",
-      "relacionamentos",
-      "reflexao"
+      "amor proprio",
+      "intuicao feminina",
+      "limites emocionais",
+      "relacionamento saudavel",
+      "maturidade emocional"
     ]
   }
 }
