@@ -1,0 +1,18 @@
+{
+  "selo": "SENHORA INTUIÇÃO",
+  "cor_destaque": "#D4AF77",
+  "cor_badge": "#7A1C33",
+  "voz": "pt-BR-FranciscaNeural",
+  "rate_base": "-10%",
+  "pitch_base": "-2Hz",
+  "estilo_narrativo": "Conversa íntima, firme e acolhedora de psicologia feminina (estilo Dra. Andréa Vermont / Pamela Magalhães): limites, intuição, autoestima madura e relações saudáveis.",
+  "termos_bloqueados_visuais": [
+    "skateboard",
+    "office laptop",
+    "brooklyn bridge",
+    "neon",
+    "man shouting"
+  ],
+  "canal_chave": "senhora_intuicao",
+  "usar_serif_capa": true
+}
