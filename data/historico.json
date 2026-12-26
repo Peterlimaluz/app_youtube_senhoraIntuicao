@@ -782,6 +782,18 @@
       "youtube_id": "QgR-5iY_fgo",
       "url_youtube": "https://youtu.be/QgR-5iY_fgo",
       "atualizado_em": "2026-12-25T10:07:31.316584"
+    },
+    "tiktok_7723260759236463878": {
+      "formato": "shorts",
+      "tiktok_id": "7723260759236463878",
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7723260759236463878",
+      "frase_original": "👊🚀🎯",
+      "titulo": "A maturidade de recuar quando a reciprocidade acaba",
+      "descricao_unica": "Proteger sua energia é o ato de amor-próprio mais urgente que você pode ter hoje. Qual limite você escolheu não negociar esta semana?",
+      "status": "postado",
+      "youtube_id": "60lU-weKhBQ",
+      "url_youtube": "https://youtu.be/60lU-weKhBQ",
+      "atualizado_em": "2026-12-26T10:06:55.361306"
     }
   },
   "clipes_usados": {
@@ -2289,6 +2301,11 @@
       "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7719316542411771137",
       "youtube_id": "QgR-5iY_fgo",
       "usado_em": "2026-12-25T10:07:31.316584"
+    },
+    "7723260759236463878": {
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7723260759236463878",
+      "youtube_id": "60lU-weKhBQ",
+      "usado_em": "2026-12-26T10:06:55.361306"
     }
   },
   "tiktok_ids_ignorados": {
@@ -2375,6 +2392,18 @@
     "7719720734716644660": {
       "motivo": "frase_duplicada: TikTok video #7721788598231502081",
       "registrado_em": "2026-12-25T10:06:48.685591"
+    },
+    "7723386860948540678": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2026-12-26T10:06:33.605968"
+    },
+    "7723349075466259764": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2026-12-26T10:06:35.141570"
+    },
+    "7723272240741092614": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2026-12-26T10:06:36.587920"
     }
   },
   "frases_usadas": [
