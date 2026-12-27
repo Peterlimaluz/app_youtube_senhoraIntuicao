@@ -758,6 +758,42 @@
       "youtube_id": "IHs7IJfjIlo",
       "url_youtube": "https://youtu.be/IHs7IJfjIlo",
       "atualizado_em": "2026-12-23T10:07:02.090492"
+    },
+    "tiktok_7721450660188802356": {
+      "formato": "shorts",
+      "tiktok_id": "7721450660188802356",
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7721450660188802356",
+      "frase_original": "💫✨️",
+      "titulo": "A arte de se escolher antes de agradar os outros",
+      "descricao_unica": "Sua intuição sempre sabe quando é hora de priorizar o próprio coração. Qual foi o limite que você estabeleceu por amor a si mesma hoje?",
+      "status": "postado",
+      "youtube_id": "dHdp-SuDCds",
+      "url_youtube": "https://youtu.be/dHdp-SuDCds",
+      "atualizado_em": "2026-12-24T10:06:49.634379"
+    },
+    "tiktok_7719316542411771137": {
+      "formato": "shorts",
+      "tiktok_id": "7719316542411771137",
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7719316542411771137",
+      "frase_original": "🔮🌬✨️🔥",
+      "titulo": "A clareza de quem já não aceita menos do que merece",
+      "descricao_unica": "Sua intuição sempre avisa quando é hora de priorizar a própria energia. Qual foi o limite que você aprendeu a colocar este ano?",
+      "status": "postado",
+      "youtube_id": "QgR-5iY_fgo",
+      "url_youtube": "https://youtu.be/QgR-5iY_fgo",
+      "atualizado_em": "2026-12-25T10:07:31.316584"
+    },
+    "tiktok_7723260759236463878": {
+      "formato": "shorts",
+      "tiktok_id": "7723260759236463878",
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7723260759236463878",
+      "frase_original": "👊🚀🎯",
+      "titulo": "A maturidade de recuar quando a reciprocidade acaba",
+      "descricao_unica": "Proteger sua energia é o ato de amor-próprio mais urgente que você pode ter hoje. Qual limite você escolheu não negociar esta semana?",
+      "status": "postado",
+      "youtube_id": "60lU-weKhBQ",
+      "url_youtube": "https://youtu.be/60lU-weKhBQ",
+      "atualizado_em": "2026-12-26T10:06:55.361306"
     }
   },
   "clipes_usados": {
@@ -2255,12 +2291,119 @@
       "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7722332252075511092",
       "youtube_id": "IHs7IJfjIlo",
       "usado_em": "2026-12-23T10:07:02.090492"
+    },
+    "7721450660188802356": {
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7721450660188802356",
+      "youtube_id": "dHdp-SuDCds",
+      "usado_em": "2026-12-24T10:06:49.634379"
+    },
+    "7719316542411771137": {
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7719316542411771137",
+      "youtube_id": "QgR-5iY_fgo",
+      "usado_em": "2026-12-25T10:07:31.316584"
+    },
+    "7723260759236463878": {
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7723260759236463878",
+      "youtube_id": "60lU-weKhBQ",
+      "usado_em": "2026-12-26T10:06:55.361306"
     }
   },
   "tiktok_ids_ignorados": {
     "7722106428827258118": {
       "motivo": "nao_e_video_mp4_ou_erro_download",
       "registrado_em": "2026-12-22T10:06:49.947103"
+    },
+    "7722625233210838324": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2026-12-24T10:06:25.825246"
+    },
+    "7722530171156254004": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2026-12-24T10:06:28.297210"
+    },
+    "7721755743820532998": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2026-12-24T10:06:29.235384"
+    },
+    "7721749989050862849": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2026-12-24T10:06:30.475966"
+    },
+    "7721566068669451521": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2026-12-24T10:06:31.346839"
+    },
+    "7721565952667634950": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2026-12-24T10:06:33.807019"
+    },
+    "7721477938201316609": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2026-12-24T10:06:34.858375"
+    },
+    "7723025219165736193": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2026-12-25T10:06:29.257203"
+    },
+    "7722931341217664257": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2026-12-25T10:06:30.363668"
+    },
+    "7722884715589406004": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2026-12-25T10:06:32.116595"
+    },
+    "7721413073361292596": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2026-12-25T10:06:33.758661"
+    },
+    "7721401954865335553": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2026-12-25T10:06:34.950178"
+    },
+    "7720636428505369862": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2026-12-25T10:06:36.102647"
+    },
+    "7720461086331260212": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2026-12-25T10:06:37.686370"
+    },
+    "7720435300689923380": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2026-12-25T10:06:41.159272"
+    },
+    "7720432355361541394": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2026-12-25T10:06:42.638109"
+    },
+    "7720102178592935174": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2026-12-25T10:06:44.591697"
+    },
+    "7720093015280307508": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2026-12-25T10:06:45.937773"
+    },
+    "7720092179783273735": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2026-12-25T10:06:47.091356"
+    },
+    "7719720734716644660": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2026-12-25T10:06:48.685591"
+    },
+    "7723386860948540678": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2026-12-26T10:06:33.605968"
+    },
+    "7723349075466259764": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2026-12-26T10:06:35.141570"
+    },
+    "7723272240741092614": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2026-12-26T10:06:36.587920"
     }
   },
   "frases_usadas": [
