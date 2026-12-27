@@ -1,29 +1,26 @@
-name: Agente Senhora Intuição (TikTok Oficial -> YouTube Shorts)
+name: Agente Senhora Intuição v4 (1 Longo + 2 Shorts)
 
 on:
+  schedule:
+    - cron: '0 13 * * *'   # 10:00 BRT (prioriza o 1 Longo diário)
+    - cron: '0 17 * * *'   # 14:00 BRT (Short 1 do dia)
+    - cron: '0 22 * * *'   # 19:00 BRT (Short 2 do dia)
   workflow_dispatch:
     inputs:
       modo:
-        description: "Tipo de vídeo (auto ou short)"
-        required: false
-        default: "short"
+        description: 'Modo de execução (auto, longo, short)'
+        required: true
+        default: 'auto'
 
-permissions:
-  contents: write
+concurrency:
+  group: senhora-intuicao-publisher
+  cancel-in-progress: false
 
 jobs:
   executar-agente:
     runs-on: ubuntu-latest
-
-    env:
-      TZ: America/Sao_Paulo
-      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-      YT_PRIVACY_STATUS: "public"
-
+    permissions:
+      contents: write
     steps:
       - name: Baixar repositório
         uses: actions/checkout@v4
@@ -31,27 +28,35 @@ jobs:
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: '3.11'
 
-      - name: Instalar dependências
+      - name: Instalar FFmpeg e dependências
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg
-          python -m pip install --upgrade pip
+          sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
           pip install -r requirements.txt
-          pip install --upgrade yt-dlp
 
-      - name: Executar agente
+      - name: Executar agente Senhora Intuição v4
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
         run: |
-          python main.py --modo "${{ github.event.inputs.modo || 'short' }}"
+          MODO="${{ github.event.inputs.modo || 'auto' }}"
+          python main.py --modo "$MODO"
 
-      - name: Salvar historico.json atualizado
+      - name: Salvar histórico atualizado (sem conflito de rebase)
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add data/historico.json
-          if ! git diff --staged --quiet; then
-            git commit -m "Atualiza historico.json [skip ci]"
-            git pull --rebase origin main || true
-            git push
+          git add data/historico.json data/historico_supabase.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualiza historico Senhora Intuicao v4 [skip ci]"
+            git pull --no-rebase -X ours origin main || true
+            git push origin main
           fi

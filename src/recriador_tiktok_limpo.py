@@ -360,7 +360,8 @@ def recriar_short_limpo_de_tiktok(
     # 1. Áudio 100% livre de direitos (voz Francisca + trilha livre local)
     voz_path = _gerar_voz_francisca(frase, pasta_temp / "voz_francisca.mp3") if narrar_frase else None
     dur_voz = _obter_duracao(voz_path) if voz_path else 0.0
-    duracao_final = min(55.0, max(11.0, dur_voz + 1.8 if dur_voz > 0 else 13.0))
+    min_short = float(cfg.get("tiktok_oficial", {}).get("duracao_min_recriado_seg", 18.0))
+    duracao_final = min(55.0, max(min_short, dur_voz + 2.4 if dur_voz > 0 else min_short))
 
     edicao = cfg.get("edicao", {}) if isinstance(cfg.get("edicao"), dict) else {}
     pasta_musicas = Path(str(edicao.get("pasta_musicas", "assets/musicas")))

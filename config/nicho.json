@@ -9,7 +9,7 @@
   },
   "limites": {
     "max_longos_dia": 1,
-    "max_shorts_dia": 1
+    "max_shorts_dia": 2
   },
   "supabase": {
     "ativar": true,
@@ -33,7 +33,9 @@
     "limiar_similaridade_frase": 0.72,
     "manter_audio_original": true,
     "pasta_musicas_alternativas": "assets/musicas",
-    "volume_musica_alternativa": 0.3
+    "volume_musica_alternativa": 0.3,
+    "duracao_min_recriado_seg": 18.0,
+    "usar_recriador_limpo": true
   },
   "narracao": {
     "ativar_edge_tts": true,
@@ -50,8 +52,13 @@
     ],
     "duracao_alvo_longo_seg": 540,
     "filtro_cor": "eq=contrast=1.08:brightness=-0.03:saturation=0.92",
-    "volume_musica_com_voz": 0.14,
-    "marca_dagua": "assets/logo.png"
+    "volume_musica_com_voz": 0.13,
+    "marca_dagua": "assets/logo.png",
+    "duracao_corte_longo_seg": 6.0,
+    "pasta_musicas": "assets/musicas",
+    "volume_musica_sem_voz": 0.38,
+    "fator_velocidade": 1.0,
+    "aplicar_vinheta": true
   },
   "thumbnail": {
     "resolucao": [
@@ -93,5 +100,21 @@
       "relacionamento saudavel",
       "maturidade emocional"
     ]
+  },
+  "legendas": {
+    "ativar": true,
+    "fonte": "DejaVu Sans",
+    "tamanho_short": 82,
+    "tamanho_longo": 54,
+    "max_palavras_short": 3,
+    "max_palavras_longo": 5,
+    "caixa_alta_short": true,
+    "karaoke_short": true,
+    "karaoke_longo": true,
+    "cor_primaria": "&H00FFFFFF",
+    "cor_destaque": "&H0077AFD4",
+    "cor_contorno": "&H00000000",
+    "margem_inferior_short": 580,
+    "margem_inferior_longo": 88
   }
 }
