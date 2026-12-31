@@ -52,9 +52,11 @@ jobs:
 
       - name: Salvar histórico atualizado (sem conflito de rebase)
         run: |
+          rm -f cookies.txt
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add data/historico.json data/historico_supabase.json || true
+          [ -f data/historico.json ] && git add data/historico.json || true
+          [ -f data/historico_supabase.json ] && git add data/historico_supabase.json || true
           if ! git diff --cached --quiet; then
             git commit -m "Atualiza historico Senhora Intuicao v4 [skip ci]"
             git pull --no-rebase -X ours origin main || true
