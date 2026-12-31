@@ -34,7 +34,7 @@
     "manter_audio_original": true,
     "pasta_musicas_alternativas": "assets/musicas",
     "volume_musica_alternativa": 0.3,
-    "duracao_min_recriado_seg": 18.0,
+    "duracao_min_recriado_seg": 18,
     "usar_recriador_limpo": true
   },
   "narracao": {
@@ -54,10 +54,10 @@
     "filtro_cor": "eq=contrast=1.08:brightness=-0.03:saturation=0.92",
     "volume_musica_com_voz": 0.13,
     "marca_dagua": "assets/logo.png",
-    "duracao_corte_longo_seg": 6.0,
+    "duracao_corte_longo_seg": 6,
     "pasta_musicas": "assets/musicas",
     "volume_musica_sem_voz": 0.38,
-    "fator_velocidade": 1.0,
+    "fator_velocidade": 1,
     "aplicar_vinheta": true
   },
   "thumbnail": {
@@ -116,5 +116,56 @@
     "cor_contorno": "&H00000000",
     "margem_inferior_short": 580,
     "margem_inferior_longo": 88
+  },
+  "captura": {
+    "fontes": [
+      "pixabay",
+      "pexels"
+    ],
+    "queries_longo": [
+      "woman window rain calm aesthetic",
+      "coffee morning sunlight peaceful woman",
+      "sunset ocean silhouette calm woman",
+      "candles dark cozy aesthetic evening",
+      "autumn forest peaceful walk woman",
+      "city night lights rain window moody"
+    ],
+    "queries_short": [
+      "woman calm aesthetic sunset",
+      "rain window night moody",
+      "candles cozy aesthetic",
+      "ocean waves peaceful sunset"
+    ],
+    "tags_obrigatorias": [
+      "woman",
+      "sunset",
+      "rain",
+      "window",
+      "coffee",
+      "candle",
+      "ocean",
+      "sea",
+      "nature",
+      "forest",
+      "night",
+      "light",
+      "calm",
+      "city"
+    ],
+    "tags_bloqueadas_extras": [
+      "green screen",
+      "chroma key",
+      "cartoon",
+      "anime",
+      "party",
+      "dance",
+      "gym",
+      "workout",
+      "car race",
+      "explosion",
+      "war"
+    ],
+    "duracao_min_clipe_seg": 5,
+    "largura_min_px": 720
   }
 }

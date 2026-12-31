@@ -195,3 +195,65 @@ def contar_uploads_hoje(formato: str | None = None, db_path: str = DB_PATH) -> i
             continue
         total += 1
     return total
+
+
+def _normalizar_titulo(titulo: str) -> str:
+    return normalizar_texto(titulo)
+
+
+def clipe_ja_usado(clipe_id: str, db_path: str = DB_PATH) -> bool:
+    dados = carregar_historico(db_path)
+    usados = dados.get("clipes_usados", [])
+    return str(clipe_id) in usados if isinstance(usados, list) else False
+
+
+def registrar_clipes_usados(clipes: list[dict], db_path: str = DB_PATH) -> None:
+    dados = carregar_historico(db_path)
+    usados = dados.setdefault("clipes_usados", [])
+    if not isinstance(usados, list):
+        usados = []
+        dados["clipes_usados"] = usados
+    for c in clipes:
+        if isinstance(c, dict):
+            cid = f"{c.get('fonte', 'src')}_{c.get('id', '')}".strip("_")
+            if cid and cid not in usados:
+                usados.append(cid)
+    salvar_historico(dados, db_path)
+
+
+def roteiro_ja_usado(nome_roteiro: str, db_path: str = DB_PATH) -> bool:
+    dados = carregar_historico(db_path)
+    usados = dados.get("roteiros_usados", [])
+    return nome_roteiro in usados if isinstance(usados, list) else False
+
+
+def registrar_roteiro_usado(nome_roteiro: str, db_path: str = DB_PATH) -> None:
+    dados = carregar_historico(db_path)
+    usados = dados.setdefault("roteiros_usados", [])
+    if isinstance(usados, list) and nome_roteiro not in usados:
+        usados.append(nome_roteiro)
+    salvar_historico(dados, db_path)
+
+
+def registrar_upload(
+    producao_id: str,
+    formato: str,
+    titulo: str,
+    status: str,
+    youtube_id: str | None = None,
+    clipes_ids: list[str] | None = None,
+    db_path: str = DB_PATH,
+) -> None:
+    dados = carregar_historico(db_path)
+    uploads = dados.setdefault("uploads", {})
+    if isinstance(uploads, dict):
+        uploads[producao_id] = {
+            "formato": formato,
+            "titulo": titulo,
+            "status": status,
+            "youtube_id": youtube_id,
+            "url_youtube": f"https://youtu.be/{youtube_id}" if youtube_id else None,
+            "clipes_ids": list(clipes_ids or []),
+            "atualizado_em": datetime.now().isoformat(),
+        }
+    salvar_historico(dados, db_path)
