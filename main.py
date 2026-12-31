@@ -129,10 +129,17 @@ def _capturar_clipes_longo(cfg: dict[str, Any], qtd_necessaria: int, pastas: lis
     try:
         from src.capturador_supabase import selecionar_e_baixar_clipes_episodio
 
+        sb_cfg = cfg.get("supabase", {}) if isinstance(cfg.get("supabase"), dict) else {}
+        bucket_sb = os.getenv("SUPABASE_BUCKET", "").strip() or str(sb_cfg.get("bucket", "senhora_intuicao"))
+        cooldown_sb = int(sb_cfg.get("cooldown_dias", 10))
+        pastas_cfg = sb_cfg.get("pastas", [])
+        seq_base = list(pastas) if pastas else (list(pastas_cfg) if isinstance(pastas_cfg, list) and pastas_cfg else ["01_solitude_reflection", "02_calm_rituals", "03_rain_dusk_depth", "04_freedom_peace", "05_minimalist_luxury"])
+
         brutos = selecionar_e_baixar_clipes_episodio(
-            qtd_clipes=qtd_necessaria,
+            sequencia_humores=seq_base,
+            bucket=bucket_sb,
             pasta_destino=str(pasta_sb),
-            categorias_preferidas=pastas or None,
+            dias_quarentena=cooldown_sb,
         )
         if isinstance(brutos, list):
             for idx, item in enumerate(brutos):
@@ -142,7 +149,7 @@ def _capturar_clipes_longo(cfg: dict[str, Any], qtd_necessaria: int, pastas: lis
                         clipes.append(
                             {
                                 "fonte": "supabase",
-                                "id": str(item.get("id", item.get("nome", f"sb_{idx}"))),
+                                "id": str(item.get("id", item.get("arquivo", item.get("nome", f"sb_{idx}")))),
                                 "caminho_local": cam,
                             }
                         )
@@ -284,6 +291,9 @@ def executar_short_limpo(cfg: dict[str, Any], dry_run: bool = False) -> None:
     from src.gerador_metadados import gerar_titulo_e_descricao_unicos
 
     TEMP_DIR.mkdir(parents=True, exist_ok=True)
+    tk_env = os.getenv("TIKTOK_PROFILE_URL", "").strip()
+    if tk_env and isinstance(cfg.get("tiktok_oficial"), dict):
+        cfg["tiktok_oficial"]["perfil_url"] = tk_env
     video = capturar_proximo_video_oficial(cfg)
     if not video:
         print("[AVISO] Nenhum vídeo inédito do TikTok disponível no momento.")
