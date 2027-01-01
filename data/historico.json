@@ -815,6 +815,18 @@
       "youtube_id": "NSVFADwBcOs",
       "url_youtube": "https://youtu.be/NSVFADwBcOs",
       "atualizado_em": "2027-01-01T02:23:31.847452"
+    },
+    "tiktok_7716669904786623750": {
+      "formato": "shorts",
+      "tiktok_id": "7716669904786623750",
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7716669904786623750",
+      "frase_original": "👊👊👊👊👊",
+      "titulo": "A firmeza de quem não tolera migalhas",
+      "descricao_unica": "Postar limites firmes exige coragem e maturidade emocional de verdade. Qual foi o limite mais difícil que você já colocou na sua vida?",
+      "status": "postado",
+      "youtube_id": "p7-IQJNPfu4",
+      "url_youtube": "https://youtu.be/p7-IQJNPfu4",
+      "atualizado_em": "2027-01-01T13:07:16.608799"
     }
   },
   "clipes_usados": {
@@ -2332,6 +2344,11 @@
       "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7724924768004214068",
       "youtube_id": "NSVFADwBcOs",
       "usado_em": "2027-01-01T02:23:31.847452"
+    },
+    "7716669904786623750": {
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7716669904786623750",
+      "youtube_id": "p7-IQJNPfu4",
+      "usado_em": "2027-01-01T13:07:16.608799"
     }
   },
   "tiktok_ids_ignorados": {
@@ -2438,6 +2455,74 @@
     "7725121580191321345": {
       "motivo": "frase_duplicada: TikTok video #7721788598231502081",
       "registrado_em": "2027-01-01T02:23:07.328898"
+    },
+    "7724120643188428033": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2027-01-01T13:06:17.862597"
+    },
+    "7723784735238966534": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2027-01-01T13:06:19.969410"
+    },
+    "7719168789769719046": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2027-01-01T13:06:21.568138"
+    },
+    "7718926141259566337": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2027-01-01T13:06:24.425885"
+    },
+    "7718157195535191348": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2027-01-01T13:06:25.876011"
+    },
+    "7718148675335146753": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2027-01-01T13:06:28.784695"
+    },
+    "7718070616900766982": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2027-01-01T13:06:29.802928"
+    },
+    "7717832675817524486": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2027-01-01T13:06:32.720863"
+    },
+    "7717398948750560519": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2027-01-01T13:06:36.337042"
+    },
+    "7717375403458923782": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2027-01-01T13:06:39.495343"
+    },
+    "7717338802649320705": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2027-01-01T13:06:40.380024"
+    },
+    "7717296330082667828": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2027-01-01T13:06:41.847368"
+    },
+    "7717005800358595861": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2027-01-01T13:06:42.958654"
+    },
+    "7716964141566561537": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2027-01-01T13:06:44.040056"
+    },
+    "7716941520187772180": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2027-01-01T13:06:45.213517"
+    },
+    "7716748500339330324": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2027-01-01T13:06:46.691974"
+    },
+    "7716702958880132372": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2027-01-01T13:06:47.720288"
     }
   },
   "frases_usadas": [
