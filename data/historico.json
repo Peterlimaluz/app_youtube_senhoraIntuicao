@@ -803,6 +803,18 @@
       "youtube_id": "JCWzuU5FLdk",
       "url_youtube": "https://youtu.be/JCWzuU5FLdk",
       "atualizado_em": "2027-01-01T01:10:18.268104"
+    },
+    "tiktok_7724924768004214068": {
+      "formato": "shorts",
+      "tiktok_id": "7724924768004214068",
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7724924768004214068",
+      "frase_original": "💖💖💖💖💖",
+      "titulo": "A maturidade de não se explicar para quem não quer entender",
+      "descricao_unica": "Algumas conexões exigem mais do que temos para oferecer e está tudo bem se afastar. Qual foi o limite que você estabeleceu hoje pela sua paz?",
+      "status": "postado",
+      "youtube_id": "NSVFADwBcOs",
+      "url_youtube": "https://youtu.be/NSVFADwBcOs",
+      "atualizado_em": "2027-01-01T02:23:31.847452"
     }
   },
   "clipes_usados": {
@@ -2315,6 +2327,11 @@
       "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7723260759236463878",
       "youtube_id": "60lU-weKhBQ",
       "usado_em": "2026-12-26T10:06:55.361306"
+    },
+    "7724924768004214068": {
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7724924768004214068",
+      "youtube_id": "NSVFADwBcOs",
+      "usado_em": "2027-01-01T02:23:31.847452"
     }
   },
   "tiktok_ids_ignorados": {
@@ -2413,6 +2430,14 @@
     "7723272240741092614": {
       "motivo": "frase_duplicada: TikTok video #7721788598231502081",
       "registrado_em": "2026-12-26T10:06:36.587920"
+    },
+    "7725547880827636993": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2027-01-01T02:23:05.771316"
+    },
+    "7725121580191321345": {
+      "motivo": "frase_duplicada: TikTok video #7721788598231502081",
+      "registrado_em": "2027-01-01T02:23:07.328898"
     }
   },
   "frases_usadas": [
