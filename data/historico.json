@@ -836,6 +836,18 @@
       "youtube_id": "u9qMftzugT8",
       "url_youtube": "https://youtu.be/u9qMftzugT8",
       "atualizado_em": "2027-01-02T01:08:57.211528"
+    },
+    "tiktok_7725915318056422662": {
+      "formato": "shorts",
+      "tiktok_id": "7725915318056422662",
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7725915318056422662",
+      "frase_original": "🥂✨️",
+      "titulo": "A leveza de brindar às próprias vitórias silenciosas",
+      "descricao_unica": "Existe um poder imenso em celebrar a mulher que você se tornou sem precisar da aprovação de ninguém. Qual conquista sua você brindaria hoje?",
+      "status": "postado",
+      "youtube_id": "6UU-iIvNaRw",
+      "url_youtube": "https://youtu.be/6UU-iIvNaRw",
+      "atualizado_em": "2027-01-02T02:24:00.422987"
     }
   },
   "clipes_usados": {
@@ -2358,6 +2370,11 @@
       "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7716669904786623750",
       "youtube_id": "p7-IQJNPfu4",
       "usado_em": "2027-01-01T13:07:16.608799"
+    },
+    "7725915318056422662": {
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7725915318056422662",
+      "youtube_id": "6UU-iIvNaRw",
+      "usado_em": "2027-01-02T02:24:00.422987"
     }
   },
   "tiktok_ids_ignorados": {
@@ -2532,6 +2549,10 @@
     "7716702958880132372": {
       "motivo": "nao_e_video_mp4_ou_erro_download",
       "registrado_em": "2027-01-01T13:06:47.720288"
+    },
+    "7725928079654128902": {
+      "motivo": "nao_e_video_mp4_ou_erro_download",
+      "registrado_em": "2027-01-02T02:23:30.506736"
     }
   },
   "frases_usadas": [
