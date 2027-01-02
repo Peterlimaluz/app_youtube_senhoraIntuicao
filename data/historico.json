@@ -848,6 +848,18 @@
       "youtube_id": "6UU-iIvNaRw",
       "url_youtube": "https://youtu.be/6UU-iIvNaRw",
       "atualizado_em": "2027-01-02T02:24:00.422987"
+    },
+    "tiktok_7716610988249812244": {
+      "formato": "shorts",
+      "tiktok_id": "7716610988249812244",
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7716610988249812244",
+      "frase_original": "👊🎯🔥",
+      "titulo": "O peso de sustentar sozinha uma relação fria",
+      "descricao_unica": "Reconhecer quando o esforço deixou de ser mútuo exige coragem e amor-próprio. Qual foi o sinal que te fez colocar um ponto final? Deixe seu comentário.",
+      "status": "postado",
+      "youtube_id": "7kHsUdM5lmU",
+      "url_youtube": "https://youtu.be/7kHsUdM5lmU",
+      "atualizado_em": "2027-01-02T13:06:54.769411"
     }
   },
   "clipes_usados": {
@@ -2375,6 +2387,11 @@
       "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7725915318056422662",
       "youtube_id": "6UU-iIvNaRw",
       "usado_em": "2027-01-02T02:24:00.422987"
+    },
+    "7716610988249812244": {
+      "url_tiktok": "https://www.tiktok.com/@senhoraintuicao/video/7716610988249812244",
+      "youtube_id": "7kHsUdM5lmU",
+      "usado_em": "2027-01-02T13:06:54.769411"
     }
   },
   "tiktok_ids_ignorados": {
